@@ -21,8 +21,10 @@ function head(title, back, tabs, cur) {
 // زر متابعة الأهل يظهر فقط على جهاز الأب (الذي فُتح عليه رابط اللوحة بالمفتاح مرة واحدة)
 function showParent() {
   if (!window.PARENT_IN_PAGE) return false;
-  if (!window.TRACK_URL) return true;
-  try { return !!localStorage.getItem('parent-key') || /[?&]k=/.test(location.search) } catch (e) { return false }
+  if (!window.TRACK_URL) return true; // نسخة Claude المحلية
+  // على الموقع: لا تظهر أبداً في شاشة الأولاد، وتُمسح أي بيانات للوحة محفوظة على هذا الجهاز
+  try { localStorage.removeItem('parent-key'); localStorage.removeItem('parent-events') } catch (e) { }
+  return false;
 }
 function picker() {
   hdr.className = 'noTabs';
