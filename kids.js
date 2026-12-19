@@ -107,7 +107,7 @@ function refs(sid) {
 
 // ---------- الدرس ----------
 // حالة الدرس محفوظة لكل طالب على حدة
-const KEY = () => 'study3-' + (KID ? KID.id : '') + '-' + (D ? D.L.id : '');
+const KEY = () => 'study4-' + (KID ? KID.id : '') + '-' + (D ? D.L.id : '');
 function blankG() { return { a: {}, r: {}, dr: {}, t0: null, t1: null, qi: 0 } }
 let S;
 function loadS() {
@@ -159,8 +159,11 @@ function groupsList() {
     if (done) { cls += ' done'; const R = compute(D.gItems(g.n), st.a, st.r); sub = `مكتملة · النتيجة <span dir="ltr">${pct(R.got, R.max)}%</span>` }
     else if (open) { cls += (firstOpen && firstOpen.n === g.n ? ' next' : ''); sub = n ? `بدأتها · أجبت عن ${n} من ${D.gItems(g.n).length} جزءاً` : 'جاهزة للبدء' }
     else { cls += ' lock'; sub = 'مقفلة حتى تُنهي المجموعة ' + (g.n - 1) }
-    return `<button class="${cls}" data-g="${g.n}" ${open ? '' : 'disabled'}><b>المجموعة ${g.n}</b><span>${sub}</span></button>`;
-  }).join('')}</div>`;
+    return `<button class="${cls}" data-g="${g.n}" ${open ? '' : 'disabled'}><b>المجموعة ${g.n}</b>${g.title ? `<small class="muted">${g.title}</small>` : ''}<span>${sub}</span></button>`;
+  }).join('')}</div>
+  <h3>نسخة ورقية للطباعة</h3><p class="muted">ملف PDF لأسئلة كل مجموعة مع أماكن للإجابة، للحل على الورق.</p>
+  <div class="pills">${D.GROUPS.map(g => window.PDFS[`${KID.id}/${SID}/${D.L.id}-g${g.n}`] ? `<button class="pill" data-pp="${g.n}">طباعة المجموعة ${g.n} (PDF)</button>` : '').join('')}</div><p id="ppMsg" class="muted"></p>`;
+  app.querySelectorAll('[data-pp]').forEach(b => b.onclick = () => { const n = +b.dataset.pp; T('pdf', { lvl: 'group', g: n }); downloadPdf(window.PDFS[`${KID.id}/${SID}/${D.L.id}-g${n}`], `أسئلة الدرس ${D.L.id} المجموعة ${n}.pdf`, document.getElementById('ppMsg')) });
   app.querySelectorAll('[data-g]').forEach(b => b.onclick = () => { S.cur = +b.dataset.g; const st = G(S.cur); if (st.t1) result(); else { if (!st.t0) { st.t0 = Date.now(); T('group_start', { g: S.cur, t0: st.t0 }) } save(); quiz() } });
 }
 

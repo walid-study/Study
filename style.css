@@ -96,3 +96,4 @@ a.tile{text-decoration:none}
 .lrow em.soon{color:var(--mute);background:var(--line)}
 .note{background:var(--plasmaBg);border-radius:12px;padding:8px 12px;font-size:14px;color:var(--half);margin:0 0 12px}
 @media print{.top .back{display:none}}
+.tile small{display:block;font-size:14px;margin:2px 0 4px}

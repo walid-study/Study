@@ -45,7 +45,13 @@ window.PLAN = {
 window.PDFS = {
   "faisal/sci/3-6": "pdf/sci-3-6.pdf",
   "faisal/sci/u3": "pdf/sci-u3.pdf",
-  "faisal/sci/exam": "pdf/sci-exam.pdf"
+  "faisal/sci/exam": "pdf/sci-exam.pdf",
+  "faisal/sci/3-6-g1": "pdf/sci-3-6-g1.pdf",
+  "faisal/sci/3-6-g1-key": "pdf/sci-3-6-g1-key.pdf",
+  "faisal/sci/3-6-g2": "pdf/sci-3-6-g2.pdf",
+  "faisal/sci/3-6-g2-key": "pdf/sci-3-6-g2-key.pdf",
+  "faisal/sci/3-6-g3": "pdf/sci-3-6-g3.pdf",
+  "faisal/sci/3-6-g3-key": "pdf/sci-3-6-g3-key.pdf"
 };
 
 // المراجع: كل الملفات التي أُخذ منها المحتوى، مصنّفة. path = مكان الملف داخل الموقع

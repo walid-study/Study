@@ -147,7 +147,7 @@ function subjectView(kid, sid) {
     const le = evs.filter(e => e.l === l.id), la = atts.filter(a => a.l === l.id), M = mastery(la), P = pct(M.g, M.m);
     const done = new Set(la.filter(a => a.t1).map(a => a.g)).size, cards = new Set(le.filter(e => e.e === 'card').map(e => e.d.n)).size;
     const of = (le.find(e => e.e === 'card') || { d: {} }).d.of;
-    return `<div class="tile"><div class="lrow"><b>الدرس ${l.id}</b><em>${M.m ? `<span dir="ltr">${P}%</span>` : le.length ? 'بدأ' : 'لم يفتحه'}</em></div><span>${esc(l.name)}<br>الشرح: ${cards ? `شاهد ${cards} من ${of} بطاقات` : 'لم يفتحه'} · المجموعات المنجزة: ${done} من ${l.groups || 0}<br>${ago(le.length ? le[le.length - 1].t : 0)}</span>${M.m ? `<div class="bar" style="margin:8px 0 0"><i style="width:${P}%;background:${col(P)}"></i></div>` : ''}</div>`;
+    return `<div class="tile"><div class="lrow"><b>الدرس ${l.id}</b><em>${M.m ? `<span dir="ltr">${P}%</span>` : le.length ? 'بدأ' : 'لم يفتحه'}</em></div><span>${esc(l.name)}<br>الشرح: ${cards ? `شاهد ${cards} من ${of} بطاقات` : 'لم يفتحه'} · المجموعات المنجزة: ${done} من ${l.groups || 0}<br>${ago(le.length ? le[le.length - 1].t : 0)}</span>${M.m ? `<div class="bar" style="margin:8px 0 0"><i style="width:${P}%;background:${col(P)}"></i></div>` : ''}${keys(kid, sid, l)}</div>`;
   });
   app.innerHTML = `<p style="margin:0 0 10px"><a href="#k-${kid}" class="muted">رجوع إلى المواد</a></p>${status()}
   <h2 class="unitH" style="margin-top:0">الدروس</h2><div class="grid">${rows.join('')}</div>
@@ -156,6 +156,10 @@ function subjectView(kid, sid) {
   bindRefresh();
   app.querySelectorAll('[data-pv]').forEach(b => b.onclick = () => { pview = b.dataset.pv; renderPV(evs, atts) });
   renderPV(evs, atts);
+}
+function keys(kid, sid, l) {
+  const k = [...Array(l.groups || 0)].map((_, i) => i + 1).filter(n => window.PDFS[`${kid}/${sid}/${l.id}-g${n}-key`]);
+  return k.length ? `<span style="margin-top:8px">نسخ الطباعة: ${k.map(n => `<a href="${window.PDFS[`${kid}/${sid}/${l.id}-g${n}`]}" target="_blank">أسئلة م${n}</a> · <a href="${window.PDFS[`${kid}/${sid}/${l.id}-g${n}-key`]}" target="_blank">مفتاح م${n}</a>`).join(' | ')}</span>` : '';
 }
 function focusBox(atts) {
   const M = mastery(atts); if (!M.m) return '';
