@@ -107,7 +107,7 @@ function refs(sid) {
 
 // ---------- الدرس ----------
 // حالة الدرس محفوظة لكل طالب على حدة
-const KEY = () => 'study4-' + (KID ? KID.id : '') + '-' + (D ? D.L.id : '');
+const KEY = () => 'study5-' + (KID ? KID.id : '') + '-' + (D ? D.L.id : '');
 function blankG() { return { a: {}, r: {}, dr: {}, t0: null, t1: null, qi: 0 } }
 let S;
 function loadS() {
