@@ -18,12 +18,18 @@ function head(title, back, tabs, cur) {
 }
 
 // ---------- اختيار الطالب ----------
+// زر متابعة الأهل يظهر فقط على جهاز الأب (الذي فُتح عليه رابط اللوحة بالمفتاح مرة واحدة)
+function showParent() {
+  if (!window.PARENT_IN_PAGE) return false;
+  if (!window.TRACK_URL) return true;
+  try { return !!localStorage.getItem('parent-key') || /[?&]k=/.test(location.search) } catch (e) { return false }
+}
 function picker() {
   hdr.className = 'noTabs';
   hdr.innerHTML = `<div class="in"><small>منصة المذاكرة</small><h1>من يدرس الآن؟</h1></div>`;
   document.title = 'منصة المذاكرة';
   app.innerHTML = `<div class="grid" style="max-width:520px;margin:10px auto">${window.KIDS.map(k => `<button class="tile" data-kid="${k.id}" style="text-align:center;padding:26px"><b style="font-size:30px">${esc(k.name)}</b><span>${esc(k.grade)}</span></button>`).join('')}
-  ${window.PARENT_IN_PAGE ? `<a class="tile" href="#k-${window.KIDS[0].id}" style="text-align:center;padding:20px;border-style:dashed"><b style="font-size:24px">متابعة الأهل</b><span>نشاط الأولاد ونتائجهم</span></a>` : ''}</div>`;
+  ${showParent() ? `<a class="tile" href="#k-${window.KIDS[0].id}" style="text-align:center;padding:20px;border-style:dashed"><b style="font-size:24px">متابعة الأهل</b><span>نشاط الأولاد ونتائجهم</span></a>` : ''}</div>`;
   app.querySelectorAll('[data-kid]').forEach(b => b.onclick = () => {
     KID = window.KIDS.find(k => k.id === b.dataset.kid);
     try { localStorage.setItem('current-kid', KID.id) } catch (e) { }
