@@ -1,6 +1,6 @@
 // كود جدول متابعة الأولاد. الصقه كاملاً في Apps Script (الإضافات ← Apps Script)
 // يحفظ كل نشاط يرسله رابط الولد في ورقة اسمها log، ويعيده للوحة المتابعة فقط مع المفتاح السري.
-const KEY = 'اكتب_المفتاح_هنا';
+const KEY = 'PUT-KEY-HERE';
 
 function sheet_() {
   const ss = SpreadsheetApp.getActive();
