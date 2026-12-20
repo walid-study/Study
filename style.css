@@ -97,3 +97,6 @@ a.tile{text-decoration:none}
 .note{background:var(--plasmaBg);border-radius:12px;padding:8px 12px;font-size:14px;color:var(--half);margin:0 0 12px}
 @media print{.top .back{display:none}}
 .tile small{display:block;font-size:14px;margin:2px 0 4px}
+/* مادة الإنجليزي: المحتوى من اليسار إلى اليمين */
+.en .card,.en .q,.en .sum,.en .list .ans,.en .focus{direction:ltr;text-align:left}
+.en .card ul,.en .sum ul{padding-inline-start:20px}

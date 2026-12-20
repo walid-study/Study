@@ -47,6 +47,7 @@ function switchKid() {
 
 // ---------- الرئيسية: المواد ----------
 function home() {
+  app.classList.remove('en');
   head('موادي');
   app.innerHTML = `<div class="subj">${window.SUBJECTS.map(s => {
     const p = plan(KID.id, s.id), ls = lessonsOf(p), ready = ls.filter(l => l.ready).length;
@@ -58,6 +59,7 @@ function home() {
 // ---------- المادة: الوحدات والملخصات ----------
 function subject(sid, tab) {
   const s = subj(sid), p = plan(KID.id, sid);
+  app.classList.toggle('en', !!(p && p.lang === 'en') && tab === 'sum');
   head(s.name, '#home', [['#' + sid, 'الوحدات والدروس'], ['#' + sid + '-sum', 'ملخص الوحدة والمادة'], ['#' + sid + '-ref', 'المراجع']], tab ? '#' + sid + '-' + tab : '#' + sid);
   if (!p) { app.innerHTML = `<div class="pend">لم يُضف محتوى ${s.name} بعد. يُضاف عند وصول الكتاب والأجندة الأسبوعية.</div>`; return }
   if (tab === 'sum') return subjectSum(sid, p);
@@ -74,7 +76,7 @@ function lessonBadge(l, sid) {
 }
 let sumLvl = null;
 async function subjectSum(sid, p) {
-  const opts = p.units.map(u => ['u' + u.id, 'ملخص الوحدة ' + u.id]).concat([['exam', 'ملخص المادة ككل']]);
+  const opts = p.units.map(u => ['u' + u.id, u.pill || 'ملخص الوحدة ' + u.id]).concat([['exam', 'ملخص المادة ككل']]);
   if (!sumLvl || !opts.find(o => o[0] === sumLvl)) sumLvl = opts[0][0];
   let units, head2;
   if (sumLvl === 'exam') { units = p.units; head2 = `<h2 style="color:var(--red2);margin:6px 0">ملخص المادة ككل</h2><p class="muted">يجمع ملخصات كل الوحدات المقرّرة (${esc(p.exam)}).</p>` }
@@ -177,7 +179,7 @@ function itemHTML(it) {
   let h = `<div class="item" data-id="${it.id}">`;
   if (it.k === 'row') h += `<p>${it.label}</p>`; else if (it.q) h += `<p>${it.q}</p>`;
   if (it.k === 'choice') {
-    const short = it.o.length === 2, lettered = Q.type === 'mcq';
+    const short = it.o.length === 2, lettered = Q.type === 'mcq' || !!Q.abc;
     h += `<div class="opts" ${short ? 'style="grid-template-columns:1fr 1fr"' : ''}>${it.o.map((o, i) => { let cl = 'opt'; if (locked) { if (i === it.a) cl += ' right'; else if (i === a) cl += ' wrong' } return `<button class="${cl}" data-i="${i}" ${locked ? 'disabled' : ''}>${lettered ? LET[i] + ') ' : ''}${o}</button>` }).join('')}</div>`;
     if (locked) { const ok = a === it.a; h += `<div class="fb ${ok ? 'ok' : 'no'}">${ok ? 'إجابة صحيحة.' : 'الإجابة الصحيحة: ' + it.o[it.a] + '.'}${it.why ? ' ' + it.why : ''}</div>`; if (it.fix) h += `<div class="model"><b>التصحيح: </b>${it.fix}</div>` }
   } else if (it.k === 'multi') {
@@ -285,7 +287,7 @@ async function route() {
   if (location.hash.startsWith('#k-')) return; // لوحة المتابعة
   if (location.hash === '#start') { KID = null; try { localStorage.removeItem('current-kid') } catch (e) { } }
   if (!KID) return picker();
-  const h = location.hash, m = h.match(/^#([a-z]+)(?:-(\d+-\d+))?(?:-(quiz|sum|ref))?$/);
+  const h = location.hash, m = h.match(/^#([a-z]+)(?:-(\d+-\d+|\d+[a-z]|ex))?(?:-(quiz|sum|ref))?$/);
   if (!m || m[1] === 'home' || !subj(m[1])) return home();
   const sid = m[1], lid = m[2], tab = m[3];
   if (!lid) return subject(sid, tab);
@@ -294,7 +296,7 @@ async function route() {
   app.innerHTML = '<p class="muted">جارٍ تحميل الدرس…</p>';
   try { D = await loadLesson(KID.id, sid, lid) } catch (e) { if (n === routeN) app.innerHTML = '<div class="pend">تعذّر تحميل الدرس. تأكد من الاتصال بالإنترنت وأعد المحاولة.</div>'; return }
   if (n !== routeN) return;
-  SID = sid; loadS(); lessonHead(sid, lid, tab); T('lesson', { tab: tab || 'learn' });
+  SID = sid; loadS(); app.classList.toggle('en', D.L.lang === 'en'); lessonHead(sid, lid, tab); T('lesson', { tab: tab || 'learn' });
   if (tab === 'quiz') groupsList(); else if (tab === 'sum') lessonSum(sid); else learn();
   scrollTo(0, 0);
 }

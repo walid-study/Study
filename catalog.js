@@ -46,6 +46,26 @@ window.PLAN = {
           { id: "8-2", name: "كيف تبدو الأجسام الموجودة تحت الماء؟", ready: true, groups: 2 },
           { id: "8-3", name: "كيف تستخدم الانكسار لتشاهد الأشياء؟", ready: true, groups: 1 } ] }
       ]
+    },
+    eng: {
+      lang: "en",
+      exam: "نطاق اختبار منتصف الفصل الدراسي الثاني (مؤقت: حسب مواصفات العام الماضي، ويُحدَّث عند صدور مواصفات هذا العام): Module 5 و Module 6. الاستماع والمحادثة الشفهية خارج المنصة.",
+      units: [
+        { id: "5", name: "Module 5: Get the message across", lessons: [
+          { id: "5a", name: "Culture matters", ready: true, groups: 7 },
+          { id: "5b", name: "Messages that made history", ready: true, groups: 3 },
+          { id: "5c", name: "Notices and notes", ready: true, groups: 4 },
+          { id: "5d", name: "On the phone", ready: true, groups: 5 },
+          { id: "5e", name: "Making suggestions (email)", ready: true, groups: 2 } ] },
+        { id: "6", name: "Module 6: Making a difference", lessons: [
+          { id: "6a", name: "Pay it Forward", ready: true, groups: 6 },
+          { id: "6b", name: "Helping people in need", ready: true, groups: 5 },
+          { id: "6c", name: "SeaHelp", ready: true, groups: 4 },
+          { id: "6d", name: "Food and recipes", ready: true, groups: 2 },
+          { id: "6e", name: "Helping out and events", ready: true, groups: 3 } ] },
+        { id: "x", name: "تدريب للاختبار (قراءة خارجية وأسئلة عامة)", pill: "ملخص تدريب الاختبار", lessons: [
+          { id: "ex", name: "Unseen reading and general questions", ready: true, groups: 1 } ] }
+      ]
     }
   },
   nahla: {},
@@ -55,6 +75,42 @@ window.PLAN = {
 
 // المراجع: كل الملفات التي أُخذ منها المحتوى، مصنّفة. path = مكان الملف داخل الموقع
 window.REFS = {
+  "faisal/eng": [
+    { cat: "كتاب الطالب Portal to English 8B (الفصل الثاني)", items: [
+      { name: "كتاب الطالب: Module 5 (Get the message across)", desc: "الصفحات 58-70 مع مرجع القواعد ص 118-120. نسخة مصغّرة من الكتاب", path: "refs/eng/book-m5.pdf" },
+      { name: "كتاب الطالب: Module 6 (Making a difference)", desc: "الصفحات 71-82 مع مرجع القواعد ص 119-120. نسخة مصغّرة من الكتاب", path: "refs/eng/book-m6.pdf" },
+      { name: "حل كتاب الأنشطة (Workbook)", desc: "إجابات كتاب الأنشطة للوحدات 5 إلى 8", path: "refs/eng/wb-key-1362.pdf" } ] },
+    { cat: "الخطة والمواصفات (للعام الماضي، مرجع مؤقت)", items: [
+      { name: "مواصفات اختبار منتصف الفصل الثاني 2025-2026", desc: "Module 5 و 6، 30 درجة: استماع، محادثة، قراءة، مفردات، قواعد، كتابة. تُستبدل بمواصفات هذا العام", path: "refs/eng/specs-634-midterm.pdf" },
+      { name: "الخطة الفصلية للإنجليزي، الفصل الثاني 2025-2026", desc: "توزيع الدروس على الأسابيع. من العام الماضي", path: "refs/eng/plan-5446.pdf" } ] },
+    { cat: "أوراق المدارس والاختبارات", items: [
+      { name: "تدريبات الفرقان 2025-2026", desc: "من مدرسة فيصل", path: "refs/eng/ws-1368-furqan.pdf" },
+      { name: "أوراق مسيعيد (1)", desc: "أوراق عمل الوحدتين 5 و6", path: "refs/eng/ws-785-mesaieed-1.pdf" },
+      { name: "أوراق مسيعيد (2)", desc: "النسخة المحلولة", path: "refs/eng/ws-785-mesaieed-2.pdf" },
+      { name: "أوراق الأندلس الإثرائية المحلولة", desc: "Module 5", path: "refs/eng/ws-1277-andalus.pdf" },
+      { name: "مراجعة منتصف الفصل الثاني 2025-2026", desc: "مراجعة شاملة للوحدتين 5 و6", path: "refs/eng/ws-2018.pdf" },
+      { name: "مراجعة خالد بن أحمد (1)", desc: "محلولة", path: "refs/eng/rev-2019-khaled-1.pdf" },
+      { name: "مراجعة خالد بن أحمد (2)", desc: "غير محلولة", path: "refs/eng/rev-2019-khaled-2.pdf" },
+      { name: "مراجعة أبو بكر (1)", desc: "مراجعة الوحدتين 5 و6", path: "refs/eng/rev-2021-abubakr-1.pdf" },
+      { name: "مراجعة أبو بكر (2)", desc: "مراجعة الوحدتين 5 و6", path: "refs/eng/rev-2021-abubakr-2.pdf" },
+      { name: "اختبار Module 5 (2022-2023) محلول", desc: "مع الإجابات", path: "refs/eng/test-1363-1.pdf" },
+      { name: "اختبار Module 5 (2022-2023)", desc: "بدون إجابات", path: "refs/eng/test-1363-2.pdf" },
+      { name: "اختبار Module 6 (2022-2023) (1)", desc: "", path: "refs/eng/test-1363-3.pdf" },
+      { name: "اختبار Module 6 (2022-2023) (2)", desc: "مع الإجابات", path: "refs/eng/test-1363-4.pdf" } ] },
+    { cat: "الملازم والملخصات", items: [
+      { name: "ملزمة EZ English", desc: "صفحات الوحدتين 5 و6 فقط", path: "refs/eng/sum-4498-ez.pdf" },
+      { name: "ملزمة Creative (1)", desc: "الوحدتان 5 و6", path: "refs/eng/sum-2013-creative-1.pdf" },
+      { name: "ملزمة Creative (2)", desc: "الوحدتان 5 و6", path: "refs/eng/sum-2013-creative-2.pdf" },
+      { name: "ملخص Module 5 (بخط اليد)", desc: "", path: "refs/eng/sum-2017-module5.pdf" },
+      { name: "ملخص Module 6 (بخط اليد)", desc: "", path: "refs/eng/sum-2014-module6.pdf" } ] },
+    { cat: "الكتابة (Writing)", items: [
+      { name: "Write Rightly", desc: "تدريبات الكتابة 5E و6E", path: "refs/eng/sum-5146-write-rightly.pdf" },
+      { name: "نماذج كتابة (1)", desc: "تقرير عن اليوم الرياضي", path: "refs/eng/writing-220-1.pdf" },
+      { name: "نماذج كتابة (2)", desc: "إيميل رد على اقتراحات + وصف مهرجان", path: "refs/eng/writing-220-2.pdf" },
+      { name: "نماذج كتابة (3)", desc: "صورة", path: "refs/eng/writing-220-3.jpg" },
+      { name: "نماذج كتابة (4)", desc: "إيميل + وصف حدث", path: "refs/eng/writing-220-4.pdf" },
+      { name: "نماذج كتابة (5)", desc: "وصف مهرجان قطر للأغذية", path: "refs/eng/writing-220-5.pdf" } ] }
+  ],
   "faisal/sci": [
     { cat: "كتاب الطالب (الفصل الدراسي الثاني)", items: [
       { name: "كتاب العلوم للصف الثامن، الفصل الثاني، الجزء الأول", desc: "الوحدات 5 إلى 8. الوحدة 5 تبدأ من الصفحة 14 في الملف، والوحدة 6 من الصفحة 78، والوحدة 7 من الصفحة 136، والوحدة 8 من الصفحة 162", path: "refs/book-part1.pdf" } ] },

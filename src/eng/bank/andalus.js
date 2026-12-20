@@ -1,0 +1,46 @@
+// Priority 4: Al-Andalus Girls' School — Module 5 enrichment worksheets, Mid of Second Semester 2025/2026 (Afedni 1277)
+const S = "Al-Andalus 2025-2026 (Module 5 enrichment worksheets)";
+const L = (l, q) => Object.assign({ l }, q);
+const RC = "Read and choose the correct response.";
+module.exports = { pri: 4, make: E => [
+  L("5a", E.ch("lf", "c2", S, RC, "A: Let's ______. I'm so hungry. B: What do you think of a barbecue restaurant?", ["grab a bite", "a bit tricky", "get a move on", "Sorry, I'm busy."], 0)),
+  L("5a", E.ch("lf", "c2", S, RC, "A: I think this piece of art is ______. B: Yeah, that is why it's so famous.", ["boring", "a bit tricky", "Guess what!", "out of this world"], 3)),
+  L("5a", E.ch("lf", "c2", S, RC, "A: We have to ______ or we will be late. B: OK, I'm coming.", ["grab a bite", "get a move on", "get the hang of it", "learn how to do it"], 1)),
+  L("6b", E.ch("lf", "c4", S, RC, "A: I have an exam tomorrow. B: ______", ["Grab a bite.", "Get a move on.", "You don't think so.", "You should study hard."], 3)),
+  L("5b", E.parts("reading", "c3", S, "Read the passage and answer the questions.<br>(1) There are many positive and negative aspects of social media just like anything else. The positive uses can help people to have a productive use of their time such as healthy conversations which people like and enjoy by sharing personal and professional activities with other people, groups, and communities.<br>(2) The negative uses of social media are when people don't have an alternative way of spending their time. And so, they spend many hours using social media watching other people's life and watching celebrities' life which can make them feel less happy about their own life.<br>(3) Social media is a time pass platform for most people, especially the younger ones. Many people find social media so engaging that they forget about the time and their <u>goals</u>.<br>(4) However, there are other people who feel that social media has helped us connect with every part of the world. We can meet our loved ones that are far away, we can spread awareness, and we can send security warnings to many people at once.", [
+    { k: "choice", q: "1. What is the text MAINLY about?", o: ["our social media experience", "how life was before social media", "positive and negative aspects of social media", "the importance of social media in our life"], a: 2 },
+    { k: "choice", q: "2. What does the underlined word \"goals\" in paragraph 3 mean?", o: ["times", "words", "targets", "messages"], a: 2 },
+    { k: "text", q: "3. According to paragraph (2), what are the negative effects of social media?", model: "People spend many hours watching other people's and celebrities' lives, which can make them feel less happy about their own life." },
+    { k: "text", q: "4. In paragraph (4), how did social media help us?", model: "It helped us connect with every part of the world: we can meet our loved ones who are far away, spread awareness and send security warnings to many people at once." }])),
+  L("5a", E.ch("vocab", "c1", S, "Choose the best answer.", "Sara agreed with me because she kept ______ while I was explaining my idea.", ["waving", "hugging", "clapping", "nodding"], 3)),
+  L("5a", E.ch("vocab", "c1", S, "Choose the best answer.", "In Japan people ______ when the emperor enters the room.", ["run", "bow", "point", "move"], 1)),
+  L("5c", E.ch("vocab", "c1", S, "Choose the best answer.", "The message said he wanted to see you ______.", ["pls", "thx", "min", "asap"], 3)),
+  L("5b", E.fill("vocab", "c1", S, "Rewrite the word in brackets in the correct form (verb → noun).", "We got an ______ to our relative's wedding. (invite)", ["invitation"])),
+  L("5b", E.fill("vocab", "c1", S, "Rewrite the word in brackets in the correct form (verb → noun).", "My little sister has a great ______. (imagine)", ["imagination"])),
+  L("5b", E.fill("vocab", "c1", S, "Rewrite the word in brackets in the correct form (verb → noun).", "The invention of electricity is the greatest ______ in history. (achieve)", ["achievement"])),
+  L("5b", E.fill("vocab", "c1", S, "Fill in the blanks with: improve – busy – smile – achievement – librarian – kissed – discuss", "Let's sit down and ______ the problem.", ["discuss"])),
+  L("5a", E.fill("vocab", "c1", S, "Fill in the blanks with: improve – busy – smile – achievement – librarian – kissed – discuss", "'Come on, Mum, ______. I want to take a photo of you.'", ["smile"])),
+  L("5a", E.fill("vocab", "c1", S, "Fill in the blanks with: improve – busy – smile – achievement – librarian – kissed – discuss", "The mother ______ her baby on the cheek.", ["kissed"])),
+  L("5b", E.fill("vocab", "c1", S, "Fill in the blanks with: improve – busy – smile – achievement – librarian – kissed – discuss", "The man is very proud of his son's ______ in study.", ["achievement"])),
+  L("5d", E.fill("vocab", "c1", S, "Fill in the blanks with: improve – busy – smile – achievement – librarian – kissed – discuss", "A: Did you get through to Noora? B: No, the line was ______.", ["busy"])),
+  L("5b", E.fill("vocab", "c1", S, "Fill in the blanks with: improve – busy – smile – achievement – librarian – kissed – discuss", "Maryam wants to ______ her Spanish.", ["improve"])),
+  L("6c", E.ch("vocab", "c2", S, "Choose the correct word.", "Hamad changed his house's ______. It's far from here now.", ["celebration", "organization", "advertisement", "location"], 3)),
+  L("5a", E.ch("vocab", "c1", S, "Choose the correct word.", "Japanese people always ______ to greet others.", ["nod", "bow", "wave", "shake"], 1)),
+  L("5a", E.ch("vocab", "c1", S, "Choose the correct word.", "My father always ______ me before I go to school.", ["bows", "nods", "points", "hugs"], 3)),
+  L("5a", E.ch("grammar", "c4", S, "Choose the best answer.", "A: I love reading fantasy stories. B: ______ do I.", ["So", "too", "either", "Neither"], 0)),
+  L("5a", E.ch("grammar", "c4", S, "Choose the best answer.", "A: I can't tolerate spicy food. B: I can't ______.", ["so", "too", "either", "neither"], 2)),
+  L("5b", E.ch("grammar", "c4", S, "Complete with 'the' or '-'.", "Can you tell me how to get to ______ cinema from here?", ["the", "- (no article)"], 0, "A specific cinema → the.")),
+  L("5b", E.ch("grammar", "c4", S, "Complete with 'the' or '-'.", "______ shop is closed today.", ["The", "- (no article)"], 0, "A specific shop → the.")),
+  L("5b", E.ch("grammar", "c4", S, "Complete with 'the' or '-'.", "Gregory is one of ______ strongest men in the world.", ["the", "- (no article)"], 0, "Superlative → the.")),
+  L("5b", E.ch("grammar", "c4", S, "Complete with 'the' or '-'.", "______ milk is good for you.", ["The", "- (no article)"], 1, "Uncountable noun in general → no article.")),
+  L("5b", E.ch("grammar", "c4", S, "Complete with 'the' or '-'.", "Would you like to visit ______ Istanbul?", ["the", "- (no article)"], 1, "Cities → no article.")),
+  L("5b", E.ch("grammar", "c4", S, "Choose the correct answer.", "Khalid is ______ tallest student in our school.", ["a", "an", "the", "zero article"], 2)),
+  L("5d", E.ch("grammar", "c4", S, "Choose the correct answer.", "Ahmed is absent today. He ______ be ill.", ["may", "has", "have", "did"], 0)),
+  L("5c", E.ch("grammar", "c3", S, "Choose the correct answer.", "You ______ enter the cinema without a ticket.", ["can", "must", "need", "mustn't"], 3)),
+  L("5a", E.ch("grammar", "c4", S, "Choose the correct answer.", "A: I can swim very well. B: ______", ["So can't I.", "I can too.", "Neither can I.", "I can't either."], 1)),
+  L("ex", E.wr("grammar", "c3", S, "Correct the mistake.", "What an beautiful day for a picnic.", "What a beautiful day for a picnic.")),
+  L("5d", E.wr("grammar", "c4", S, "Do as shown between the brackets.", "There is a possibility that it will rain tomorrow. (Use could)", "It could rain tomorrow.")),
+  L("5c", E.wr("grammar", "c3", S, "Do as shown between the brackets.", "You should make your bed every day. (Use need to)", "You need to make your bed every day.")),
+  L("5d", E.wr("grammar", "c3", S, "Do as shown between the brackets.", "I have to use your computer to do my research. (Use may)", "May I use your computer to do my research?")),
+  L("5e", E.wr("writing", "c3", S, "Writing (8 marks: content, language, spelling, punctuation).", "Write an email responding to a suggestion for a celebration.", "Dear Noora,\nThanks for your email and your great suggestion to have a party for Grandma's birthday. I think it's a wonderful idea!\nI like your idea of having the party in the garden. We could decorate it with balloons and lights. The only problem is that it might be too hot in the afternoon, so why don't we start at 7 p.m.? How about making a big chocolate cake together?\nWhat do you think? Write back soon,\nMaryam"))
+] };
