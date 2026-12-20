@@ -1,9 +1,9 @@
 // رابط الطالب: المواد ← الوحدات ← الدروس، وفي كل درس: الشرح، الأسئلة، الملخص
 {
-const { esc, termOk, scoreItem, compute, pct, fmt, bars, downloadPdf, track, subj, plan, lessonsOf } = window.C;
+const { esc, termOk, scoreItem, compute, pct, fmt, bars, downloadPdf, track, subj, plan, lessonsOf, loadLesson } = window.C;
 let KID = null;
 try { KID = window.KIDS.find(k => k.id === localStorage.getItem('current-kid')) || null } catch (e) { }
-const D = window.C.lesson(); // بيانات الدرس الجاهز (درس 3-6 لفيصل فقط حالياً)
+let D = null; // بيانات الدرس المفتوح حالياً، تُحمَّل عند فتح الدرس
 const LET = ['A', 'B', 'C', 'D'];
 const app = document.getElementById('app'), hdr = document.getElementById('hdr');
 
@@ -63,28 +63,33 @@ function subject(sid, tab) {
   if (tab === 'sum') return subjectSum(sid, p);
   if (tab === 'ref') return refs(sid);
   app.innerHTML = `<p class="muted">${esc(p.exam)}</p>` + p.units.map(u => `<h2 class="unitH">${esc(u.name)}</h2><div class="grid">${u.lessons.map(l => l.ready
-    ? `<a class="tile" href="#${sid}-${l.id}"><div class="lrow"><b>الدرس ${l.id}</b><em>${lessonBadge(l)}</em></div><span>${esc(l.name)}</span></a>`
+    ? `<a class="tile" href="#${sid}-${l.id}"><div class="lrow"><b>الدرس ${l.id}</b><em>${lessonBadge(l, sid)}</em></div><span>${esc(l.name)}</span></a>`
     : `<div class="tile empty"><div class="lrow"><b style="color:var(--mute)">الدرس ${l.id}</b><em class="soon">قريباً</em></div><span>${esc(l.name)}</span></div>`).join('')}</div>`).join('');
 }
-function lessonBadge(l) {
-  if (!D || D.L.id !== l.id) return 'جاهز';
-  const done = D.GROUPS.filter(g => S.groups[g.n] && S.groups[g.n].t1).length;
-  return done ? `أنهيت ${done} من ${D.GROUPS.length} مجموعات` : 'جاهز';
+function lessonBadge(l, sid) {
+  let st = null;
+  try { st = JSON.parse(localStorage.getItem('study6-' + KID.id + '-' + sid + '-' + l.id)) } catch (e) { }
+  const done = st && st.groups ? Object.values(st.groups).filter(g => g.t1).length : 0, tot = l.groups || 0;
+  return done ? `أنهيت ${done}${tot ? ' من ' + tot : ''} مجموعات` : 'جاهز';
 }
 let sumLvl = null;
-function subjectSum(sid, p) {
+async function subjectSum(sid, p) {
   const opts = p.units.map(u => ['u' + u.id, 'ملخص الوحدة ' + u.id]).concat([['exam', 'ملخص المادة ككل']]);
   if (!sumLvl || !opts.find(o => o[0] === sumLvl)) sumLvl = opts[0][0];
-  let body, units;
-  if (sumLvl === 'exam') { units = p.units; body = `<h2 style="color:var(--red2);margin:6px 0">ملخص المادة ككل</h2><p class="muted">يجمع ملخصات كل الوحدات المقرّرة (${esc(p.exam)}).</p>` }
-  else { units = [p.units.find(u => 'u' + u.id === sumLvl)]; body = `<h2 style="color:var(--red2);margin:6px 0">ملخص ${esc(units[0].name)}</h2><p class="muted">يجمع ملخصات دروس الوحدة.</p>` }
-  const anyReady = units.some(u => u.lessons.some(l => l.ready));
-  body += units.map(u => (sumLvl === 'exam' ? `<h3 style="font-size:21px">${esc(u.name)}</h3>` : '') + u.lessons.map(l => l.ready && D && D.L.id === l.id
-    ? `<div class="lessonHead">الدرس ${l.id}: ${esc(l.name)}</div>${lessonSummary()}`
+  let units, head2;
+  if (sumLvl === 'exam') { units = p.units; head2 = `<h2 style="color:var(--red2);margin:6px 0">ملخص المادة ككل</h2><p class="muted">يجمع ملخصات كل الوحدات المقرّرة (${esc(p.exam)}).</p>` }
+  else { units = [p.units.find(u => 'u' + u.id === sumLvl)]; head2 = `<h2 style="color:var(--red2);margin:6px 0">ملخص ${esc(units[0].name)}</h2><p class="muted">يجمع ملخصات دروس الوحدة.</p>` }
+  const readyL = units.flatMap(u => u.lessons.filter(l => l.ready));
+  app.innerHTML = '<p class="muted">جارٍ تحميل الملخصات…</p>';
+  const ds = {};
+  try { await Promise.all(readyL.map(l => loadLesson(KID.id, sid, l.id).then(d => { ds[l.id] = d }))) } catch (e) { app.innerHTML = '<div class="pend">تعذّر تحميل الملخصات. تأكد من الاتصال بالإنترنت وأعد المحاولة.</div>'; return }
+  if (!location.hash.startsWith('#' + sid + '-sum')) return;
+  const body = head2 + units.map(u => (sumLvl === 'exam' ? `<h3 style="font-size:21px">${esc(u.name)}</h3>` : '') + u.lessons.map(l => ds[l.id]
+    ? `<div class="lessonHead">الدرس ${l.id}: ${esc(l.name)}</div>${lessonSummary(ds[l.id])}`
     : `<div class="pend">الدرس ${l.id}: ${esc(l.name)} · يُضاف ملخصه عند تجهيز الدرس</div>`).join('')).join('');
   const pdf = window.PDFS[`${KID.id}/${sid}/${sumLvl}`];
   app.innerHTML = `<div class="pills" style="flex-wrap:wrap">${opts.map(o => `<button data-l="${o[0]}" class="${o[0] === sumLvl ? '' : 'sec'}">${o[1]}</button>`).join('')}</div>
-  ${anyReady && pdf ? `<div class="pdfRow" style="margin:12px 0"><button class="sec" id="pdfBtn">تنزيل هذا الملخص PDF</button> <span class="muted" id="pdfMsg"></span></div>` : ''}<div class="sum">${body}</div>`;
+  ${readyL.length && pdf ? `<div class="pdfRow" style="margin:12px 0"><button class="sec" id="pdfBtn">تنزيل هذا الملخص PDF</button> <span class="muted" id="pdfMsg"></span></div>` : ''}<div class="sum">${body}</div>`;
   app.querySelectorAll('[data-l]').forEach(b => b.onclick = () => { sumLvl = b.dataset.l; subjectSum(sid, p) });
   const pb = document.getElementById('pdfBtn');
   if (pb) pb.onclick = () => { T('pdf', { lvl: sumLvl }, ''); downloadPdf(pdf, `${opts.find(o => o[0] === sumLvl)[1]} ${subj(sid).name} ${KID.name}.pdf`, document.getElementById('pdfMsg')) };
@@ -106,8 +111,9 @@ function refs(sid) {
 }
 
 // ---------- الدرس ----------
+let SID = 'sci';
 // حالة الدرس محفوظة لكل طالب على حدة
-const KEY = () => 'study5-' + (KID ? KID.id : '') + '-' + (D ? D.L.id : '');
+const KEY = () => 'study6-' + (KID ? KID.id : '') + '-' + SID + '-' + (D ? D.L.id : '');
 function blankG() { return { a: {}, r: {}, dr: {}, t0: null, t1: null, qi: 0 } }
 let S;
 function loadS() {
@@ -115,11 +121,9 @@ function loadS() {
   try { S = JSON.parse(localStorage.getItem(KEY())) } catch (e) { }
   if (!S || !S.groups) S = { ci: 0, cur: 1, groups: {} };
 }
-loadS();
 const G = n => S.groups[n] || (S.groups[n] = blankG());
 const save = () => { try { localStorage.setItem(KEY(), JSON.stringify(S)) } catch (e) { } };
 const unlocked = n => n === 1 || !!(S.groups[n - 1] && S.groups[n - 1].t1);
-let SID = 'sci';
 const T = (e, d, l) => track(e, { kid: KID.id, s: SID, l: l === undefined ? (D ? D.L.id : '') : l }, d);
 
 function lessonHead(sid, lid, tab) {
@@ -208,7 +212,6 @@ function quiz() {
   app.innerHTML = `<div class="bar"><i style="width:${answered / its.length * 100}%"></i></div>
   <span class="chip">المجموعة ${g.n} · السؤال ${st.qi + 1} من ${g.qs.length} · ${D.TY[q.type]}</span>
   <div class="q">${q.q ? `<p class="stem">${q.q}</p>` : ''}${q.img ? `<figure><img src="${q.img}" alt="صورة السؤال"></figure>` : ''}
-  ${q.tube ? `<figure><div class="tube"><img src="img/tube_plain.jpg" alt="أنبوب اختبار فيه عيّنة دم" style="max-height:300px"><span style="top:52%">X</span><span style="top:65%">Y</span><span style="top:82%">Z</span></div></figure>` : ''}
   ${q.items.map(i => itemHTML(D.ITEM[i.id])).join('')}</div>
   <div class="nav"><button class="sec" id="prev">السابق</button><button id="next">${st.qi === g.qs.length - 1 ? 'إنهاء المجموعة وعرض النتيجة' : 'التالي'}</button></div>
   <p style="text-align:center;margin-top:14px"><button class="sec" id="toList" style="min-height:40px;padding:6px 14px">قائمة المجموعات</button></p>`;
@@ -259,24 +262,26 @@ function result() {
   document.getElementById('back').onclick = groupsList;
   if (nextG) document.getElementById('goNext').onclick = () => { S.cur = nextG.n; const s2 = G(nextG.n); if (!s2.t0) { s2.t0 = Date.now(); T('group_start', { g: nextG.n, t0: s2.t0 }) } save(); quiz() };
 }
-function lessonSummary() {
-  const SUM = D.SUM;
-  return `<table><tr><th>المكوّن</th><th>الوصف</th><th>الوظيفة</th><th>كيف يتلاءم مع وظيفته</th></tr>${SUM.table.map(r => `<tr>${r.map((x, i) => `<td>${i ? x : '<b>' + x + '</b>'}</td>`).join('')}</tr>`).join('')}</table>
-  <figure><img src="img/tube.jpg" alt="أنبوب اختبار فيه عيّنة دم" style="max-height:240px"><figcaption>الشكل 3-23: البلازما في الأعلى، ثم طبقة رفيعة من الخلايا البيضاء والصفائح، ثم الخلايا الحمراء</figcaption></figure>
-  <h3>عدّ خلايا الدم</h3><ul>${SUM.counts.map(x => `<li>${x}</li>`).join('')}</ul>
-  <h3>المجهر الضوئي</h3><ul>${SUM.micro.map(x => `<li>${x}</li>`).join('')}</ul>
-  <div class="between"><strong>بين السطور (انتبه لها في الأسئلة)</strong><ul style="margin:0">${SUM.between.map(x => `<li>${x}</li>`).join('')}</ul></div>`;
+function lessonSummary(Dx) {
+  const SUM = Dx.SUM;
+  return (SUM.sections || []).map(sec => `<h3>${sec.h}</h3>` +
+    (sec.table ? `<table><tr>${sec.table.head.map(x => `<th>${x}</th>`).join('')}</tr>${sec.table.rows.map(r => `<tr>${r.map((x, i) => `<td>${i ? x : '<b>' + x + '</b>'}</td>`).join('')}</tr>`).join('')}</table>` : '') +
+    (sec.img ? `<figure><img src="${sec.img}" alt="${esc(sec.cap || '')}" style="max-height:240px"><figcaption>${sec.cap || ''}</figcaption></figure>` : '') +
+    (sec.list ? `<ul>${sec.list.map(x => `<li>${x}</li>`).join('')}</ul>` : '')).join('') +
+    (SUM.between && SUM.between.length ? `<div class="between"><strong>بين السطور (انتبه لها في الأسئلة)</strong><ul style="margin:0">${SUM.between.map(x => `<li>${x}</li>`).join('')}</ul></div>` : '');
 }
 function lessonSum(sid) {
   const pdf = window.PDFS[`${KID.id}/${sid}/${D.L.id}`];
   app.innerHTML = `${pdf ? `<div class="pdfRow" style="margin:0 0 12px"><button class="sec" id="pdfBtn">تنزيل ملخص الدرس PDF</button> <span class="muted" id="pdfMsg"></span></div>` : ''}
-  <div class="sum"><h2 style="color:var(--red2);margin:6px 0">ملخص الدرس ${D.L.id}: ${D.L.title}</h2><p class="muted">${D.L.pages}</p>${lessonSummary()}</div>`;
+  <div class="sum"><h2 style="color:var(--red2);margin:6px 0">ملخص الدرس ${D.L.id}: ${D.L.title}</h2><p class="muted">${D.L.pages}</p>${lessonSummary(D)}</div>`;
   const pb = document.getElementById('pdfBtn');
   if (pb) pb.onclick = () => { T('pdf', { lvl: 'lesson' }); downloadPdf(pdf, `ملخص الدرس ${D.L.id} ${subj(sid).name} ${KID.name}.pdf`, document.getElementById('pdfMsg')) };
 }
 
 // ---------- التوجيه ----------
-function route() {
+let routeN = 0;
+async function route() {
+  const n = ++routeN;
   if (location.hash.startsWith('#k-')) return; // لوحة المتابعة
   if (location.hash === '#start') { KID = null; try { localStorage.removeItem('current-kid') } catch (e) { } }
   if (!KID) return picker();
@@ -285,8 +290,11 @@ function route() {
   const sid = m[1], lid = m[2], tab = m[3];
   if (!lid) return subject(sid, tab);
   const l = lessonsOf(plan(KID.id, sid)).find(x => x.id === lid);
-  if (!l || !l.ready || !D || D.L.id !== lid) { location.hash = '#' + sid; return }
-  SID = sid; lessonHead(sid, lid, tab); T('lesson', { tab: tab || 'learn' });
+  if (!l || !l.ready) { location.hash = '#' + sid; return }
+  app.innerHTML = '<p class="muted">جارٍ تحميل الدرس…</p>';
+  try { D = await loadLesson(KID.id, sid, lid) } catch (e) { if (n === routeN) app.innerHTML = '<div class="pend">تعذّر تحميل الدرس. تأكد من الاتصال بالإنترنت وأعد المحاولة.</div>'; return }
+  if (n !== routeN) return;
+  SID = sid; loadS(); lessonHead(sid, lid, tab); T('lesson', { tab: tab || 'learn' });
   if (tab === 'quiz') groupsList(); else if (tab === 'sum') lessonSum(sid); else learn();
   scrollTo(0, 0);
 }

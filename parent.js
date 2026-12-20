@@ -2,7 +2,9 @@
 // اختر الولد، ثم المادة: النشاط اليومي، الإتقان، المحاولات، سجل الأخطاء الدائم
 {
 const { esc, scoreItem, compute, pct, fmt, col, bars, kidBy, subj, plan, lessonsOf } = window.C;
-const D = window.C.lesson();
+const { loadLesson, cachedLesson } = window.C;
+// يحمّل كل الدروس الجاهزة لتُقرأ أسئلتها عند حساب الإتقان وعرض المحاولات
+const preload = () => Promise.all(window.KIDS.flatMap(k => Object.keys(window.SUBJECTS.reduce((o, x) => (plan(k.id, x.id) ? (o[x.id] = 1) : 0, o), {})).flatMap(sid => lessonsOf(plan(k.id, sid)).filter(l => l.ready).map(l => loadLesson(k.id, sid, l.id).catch(() => null)))));
 const app = document.getElementById('app'), hdr = document.getElementById('hdr');
 const KK = 'parent-key', CK = 'parent-events';
 let KEY = '';
@@ -55,7 +57,7 @@ function attempts(evs) {
   });
   return Object.values(A).sort((a, b) => b.last - a.last);
 }
-const dataFor = at => D && at.l === D.L.id && at.s === 'sci' ? D : null;
+const dataFor = at => cachedLesson(at.kid, at.s, at.l);
 function mastery(atts) {
   const last = {};
   atts.slice().sort((a, b) => a.last - b.last).forEach(at => { const Dx = dataFor(at); if (!Dx) return; Dx.gItems(at.g).forEach(it => { const s = scoreItem(it, at.a[it.id], at.r[it.id], at.ov[it.id]); if (s != null) last[at.l + '|' + it.id] = { l: at.l, Dx, cc: it.cc, s } }) });
@@ -235,7 +237,7 @@ let first = true;
 async function route(skipLoad) {
   if (window.PARENT_IN_PAGE && !location.hash.startsWith('#k-')) return; // صفحة الأولاد
   if (!window.TRACK_URL) await load();
-  if (first) { app.innerHTML = '<p>جارٍ تحميل النشاط…</p>'; first = false; await load() }
+  if (first) { app.innerHTML = '<p>جارٍ تحميل النشاط…</p>'; first = false; await Promise.all([load(), preload()]) }
   else if (!skipLoad && Date.now() - lastLoad > 60000) await load();
   const m = location.hash.match(/^#k-([a-z]+)(?:-([a-z]+))?$/);
   const kid = m && kidBy(m[1]) ? m[1] : window.KIDS[0].id, sid = m && m[2] && subj(m[2]) ? m[2] : null;

@@ -12,10 +12,11 @@ window.C = (() => {
     if (it.k === 'text' || it.k === 'row') return r == null ? null : r;
     return null;
   }
-  // يبني بيانات الدرس من ملف data.js إن وُجد
-  function lesson() {
-    if (!window.LESSON) return null;
-    const D = { L: window.LESSON, CARDS: window.CARDS, GROUPS: window.GROUPS, CON: window.CONCEPTS, TY: window.TYPES, SUM: window.SUMMARY, ITEMS: [], QBY: {} };
+  // أنواع الأسئلة المشتركة
+  const TY = { mcq: "اختيار من متعدد", table: "أكمل الجدول", tf: "صح وخطأ مع التصحيح", label: "سمِّ أجزاء الشكل", data: "تحليل بيانات", essay: "صِف / اشرح / وضّح / قارن", list: "اختر من القائمة", term: "المصطلح العلمي", fill: "أكمل العبارة", short: "إجابة قصيرة", match: "صِل", order: "رتّب" };
+  // يبني بيانات الدرس من الملف الخام (lessons/*.js)
+  function buildLesson(raw) {
+    const D = { L: raw.L, CARDS: raw.CARDS, GROUPS: raw.GROUPS, CON: raw.CON, TY: Object.assign({}, TY, raw.TY || {}), SUM: raw.SUM, ITEMS: [], QBY: {} };
     D.GROUPS.forEach(g => g.qs.forEach(q => { D.QBY[q.id] = q; q.g = g.n; q.items.forEach(it => D.ITEMS.push(Object.assign({ qid: q.id, g: g.n, type: q.type, cc: it.c || q.c, src: q.src }, it))) }));
     D.ITEM = Object.fromEntries(D.ITEMS.map(i => [i.id, i]));
     D.gItems = n => D.ITEMS.filter(i => i.g === n);
@@ -23,6 +24,22 @@ window.C = (() => {
     D.itemText = it => it.k === 'row' ? D.QBY[it.qid].q + ' (' + it.label + ')' : it.q || D.QBY[it.qid].q;
     return D;
   }
+  // تحميل ملف الدرس عند الحاجة (lessons/<kid>-<subject>-<lesson>.js) وحفظه في الذاكرة
+  window.LESSONS = window.LESSONS || {};
+  const DS = {}, LP = {};
+  const lkey = (kid, sid, lid) => kid + '/' + sid + '/' + lid;
+  function loadLesson(kid, sid, lid) {
+    const k = lkey(kid, sid, lid);
+    if (DS[k]) return Promise.resolve(DS[k]);
+    if (!LP[k]) LP[k] = new Promise((res, rej) => {
+      const done = () => { if (window.LESSONS[k]) { DS[k] = buildLesson(window.LESSONS[k]); res(DS[k]) } else rej(new Error('missing ' + k)) };
+      if (window.LESSONS[k]) return done();
+      const sc = document.createElement('script'); sc.src = `lessons/${kid}-${sid}-${lid}.js?v=${window.BUILD || 1}`;
+      sc.onload = done; sc.onerror = () => { delete LP[k]; rej(new Error('load ' + k)) }; document.head.appendChild(sc);
+    });
+    return LP[k];
+  }
+  const cachedLesson = (kid, sid, lid) => DS[lkey(kid, sid, lid)] || null;
   function compute(items, a, r, ov) {
     ov = ov || {}; let got = 0, max = 0; const byC = {}, byT = {};
     items.forEach(it => {
@@ -97,5 +114,5 @@ window.C = (() => {
   const subj = id => window.SUBJECTS.find(s => s.id === id);
   const plan = (kid, s) => (window.PLAN[kid] || {})[s];
   const lessonsOf = p => p ? p.units.flatMap(u => u.lessons.map(l => Object.assign({ unit: u }, l))) : [];
-  return { esc, norm, termOk, scoreItem, lesson, compute, pct, fmt, col, bars, encode, decode, downloadPdf, track, flush, kidBy, subj, plan, lessonsOf };
+  return { esc, norm, termOk, scoreItem, buildLesson, loadLesson, cachedLesson, TY, compute, pct, fmt, col, bars, encode, decode, downloadPdf, track, flush, kidBy, subj, plan, lessonsOf };
 })();
