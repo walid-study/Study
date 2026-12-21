@@ -73,7 +73,7 @@ window.PLAN = {
       units: [
         { id: "4", name: "الوحدة 4: تحليل أنظمة المعادلات الخطية وحلّها", lessons: [
           { id: "4-1", name: "تحديد عدد حلول أنظمة المعادلات الخطية", ready: true, groups: 3 },
-          { id: "4-2", name: "حل أنظمة المعادلات بيانياً", ready: true, groups: 2 },
+          { id: "4-2", name: "حل أنظمة المعادلات بيانياً", ready: true, groups: 3 },
           { id: "4-3", name: "حل أنظمة المعادلات بالتعويض", ready: true, groups: 2 },
           { id: "4-4", name: "حل أنظمة المعادلات بالحذف", ready: true, groups: 2 } ] },
         { id: "5", name: "الوحدة 5: التطابق والتشابه", lessons: [

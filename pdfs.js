@@ -205,6 +205,8 @@ window.PDFS = {
  "faisal/math/4-2-g1-key": "pdf/math-4-2-g1-key.pdf",
  "faisal/math/4-2-g2": "pdf/math-4-2-g2.pdf",
  "faisal/math/4-2-g2-key": "pdf/math-4-2-g2-key.pdf",
+ "faisal/math/4-2-g3": "pdf/math-4-2-g3.pdf",
+ "faisal/math/4-2-g3-key": "pdf/math-4-2-g3-key.pdf",
  "faisal/math/4-3-g1": "pdf/math-4-3-g1.pdf",
  "faisal/math/4-3-g1-key": "pdf/math-4-3-g1-key.pdf",
  "faisal/math/4-3-g2": "pdf/math-4-3-g2.pdf",
