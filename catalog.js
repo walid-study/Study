@@ -66,6 +66,21 @@ window.PLAN = {
         { id: "x", name: "تدريب للاختبار (قراءة خارجية وأسئلة عامة)", pill: "ملخص تدريب الاختبار", lessons: [
           { id: "ex", name: "Unseen reading and general questions", ready: true, groups: 1 } ] }
       ]
+    },
+    math: {
+      subj: "رياضيات الصف الثامن",
+      exam: "نطاق اختبار منتصف الفصل الدراسي الثاني (مؤقت: حسب مواصفات العام الماضي، ويُحدَّث عند صدور مواصفات هذا العام). دروس الوحدة 5 قيد الإعداد.",
+      units: [
+        { id: "4", name: "الوحدة 4: تحليل أنظمة المعادلات الخطية وحلّها", lessons: [
+          { id: "4-1", name: "تحديد عدد حلول أنظمة المعادلات الخطية", ready: true, groups: 2 },
+          { id: "4-2", name: "حل أنظمة المعادلات بيانياً", ready: true, groups: 2 },
+          { id: "4-3", name: "حل أنظمة المعادلات بالتعويض", ready: true, groups: 2 },
+          { id: "4-4", name: "حل أنظمة المعادلات بالحذف", ready: true, groups: 2 } ] },
+        { id: "5", name: "الوحدة 5: التطابق والتشابه", lessons: [
+          { id: "5-1", name: "الإزاحة", ready: false }, { id: "5-2", name: "الانعكاس", ready: false }, { id: "5-3", name: "الدوران", ready: false },
+          { id: "5-4", name: "تركيب التحويلات الهندسية", ready: false }, { id: "5-5", name: "فهم الأشكال المتطابقة", ready: false }, { id: "5-6", name: "التمدد", ready: false },
+          { id: "5-7", name: "فهم الأشكال المتشابهة", ready: false }, { id: "5-8", name: "الزوايا والمستقيمات والقواطع", ready: false }, { id: "5-9", name: "الزوايا الداخلية والخارجية للمثلثات", ready: false } ] }
+      ]
     }
   },
   nahla: {},
@@ -75,6 +90,23 @@ window.PLAN = {
 
 // المراجع: كل الملفات التي أُخذ منها المحتوى، مصنّفة. path = مكان الملف داخل الموقع
 window.REFS = {
+  "faisal/math": [
+    { cat: "الكتاب", items: [
+      { name: "كتاب الرياضيات للثامن، الفصل الثاني (الوحدتان 4 و5)", desc: "الصفحات 1 إلى 123 من نسخة 2025", path: "refs/math/book-83.pdf" } ] },
+    { cat: "الخطة والمواصفات (للعام الماضي، مرجع مؤقت)", items: [
+      { name: "مواصفات اختبار منتصف الفصل الثاني 2025-2026", desc: "الوحدتان 4 و5، 30 درجة", path: "refs/math/specs-mid-2617.pdf" },
+      { name: "الخطة الفصلية للرياضيات للفصل الثاني", desc: "من العام الماضي", path: "refs/math/plan-922.pdf" } ] },
+    { cat: "أوراق المدارس والاختبارات", items: [
+      { name: "أوراق علاجية الفرقان 2025-2026", desc: "من مدرسة فيصل (الوحدتان 4 و5، بلا إجابات)", path: "refs/math/ws-458-furqan.pdf" },
+      { name: "أوراق مسيعيد", desc: "الوحدتان 4 و5", path: "refs/math/ws-1885-mesaieed-1.pdf" },
+      { name: "اختبار الوحدة 4 الأندلس محلول", desc: "", path: "refs/math/test-1364-andalus-1.pdf" },
+      { name: "مراجعة خالد بن أحمد", desc: "", path: "refs/math/ws-1882-khalid-1.pdf" },
+      { name: "مراجعة أبو بكر", desc: "", path: "refs/math/ws-1883-abubakr-1.pdf" },
+      { name: "أوراق العمل (1887)", desc: "ملف بلا اسم مدرسة", path: "refs/math/ws-1887.pdf" },
+      { name: "أوراق صلاح الدين", desc: "", path: "refs/math/ws-4682.pdf" },
+      { name: "تدريبات الخطاب", desc: "", path: "refs/math/ws-786.pdf" } ] },
+    { cat: "الملازم والملخصات", items: [
+      { name: "ملزمة الأوائل في الرياضيات", desc: "منتصف الفصل الثاني", path: "refs/math/sum-463-awael.pdf" } ] } ],
   "faisal/eng": [
     { cat: "كتاب الطالب Portal to English 8B (الفصل الثاني)", items: [
       { name: "كتاب الطالب: Module 5 (Get the message across)", desc: "الصفحات 58-70 مع مرجع القواعد ص 118-120. نسخة مصغّرة من الكتاب", path: "refs/eng/book-m5.pdf" },

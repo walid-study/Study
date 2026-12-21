@@ -1,7 +1,7 @@
 // أدوات مشتركة بين روابط الأولاد ولوحة المتابعة: التصحيح، الحساب، ترميز النتيجة
 window.C = (() => {
   const esc = s => String(s == null ? '' : s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
-  const norm = s => String(s || '').toLowerCase().replace(/[’‘`]/g, "'").replace(/[.,!?;:"]/g, '').replace(/[\u064B-\u0652\u0640]/g, '').replace(/[أإآ]/g, 'ا').replace(/ى/g, 'ي').replace(/ة/g, 'ه').replace(/(^|\s)ال/g, '$1').replace(/\s+/g, '');
+  const norm = s => String(s || '').toLowerCase().replace(/[٠-٩]/g, d => '٠١٢٣٤٥٦٧٨٩'.indexOf(d)).replace(/[−–—]/g, '-').replace(/[()\[\]]/g, '').replace(/[’‘`]/g, "'").replace(/[.,!?;:"]/g, '').replace(/[\u064B-\u0652\u0640]/g, '').replace(/[أإآ]/g, 'ا').replace(/ى/g, 'ي').replace(/ة/g, 'ه').replace(/(^|\s)ال/g, '$1').replace(/\s+/g, '');
   const termOk = (it, v) => { const n = norm(v); return !!n && it.acc.some(a => n.includes(norm(a))) };
   function scoreItem(it, a, r, ov) {
     if (ov != null) return ov;

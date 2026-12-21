@@ -11,7 +11,9 @@ const Q = {
   // جدول يكمله الطالب: rows = [[عنوان الصف, [إجابة العمود 1, إجابة العمود 2...]]]
   table: (c, src, stem, cols, rows) => ({ type: "table", c, src, q: stem, cols, items: rows.map(r => ({ k: "row", label: r[0], model: r[1] })) })
 };
-const norm = s => String(s).replace(/[\u064B-\u0652\u0640]/g, "").replace(/[أإآ]/g, "ا").replace(/ى/g, "ي").replace(/ة/g, "ه").replace(/[^\u0621-\u064Aa-zA-Z0-9]/g, "");
+const norm = s => process.env.MATHSIG
+  ? String(s).replace(/<[^>]+>/g, "").replace(/[\u064B-\u0652\u0640]/g, "").replace(/[أإآ]/g, "ا").replace(/ى/g, "ي").replace(/ة/g, "ه").replace(/[−–—]/g, "-").replace(/[^\u0621-\u064Aa-zA-Z0-9+\-=*\/^<>√π×÷%,.()°]/g, "")
+  : String(s).replace(/[\u064B-\u0652\u0640]/g, "").replace(/[أإآ]/g, "ا").replace(/ى/g, "ي").replace(/ة/g, "ه").replace(/[^\u0621-\u064Aa-zA-Z0-9]/g, "");
 const sig = q => norm((q.q || "") + q.items.map(i => (i.q || i.label || "") + (i.o ? i.o.join("") : "")).join(""));
 
 function validate(lid, groups, CON) {
