@@ -28,7 +28,7 @@ window.PLAN = {
           { id: "5-3", name: "ما العلاقة بين الصحة والتغذية؟", ready: true, groups: 1 },
           { id: "5-4", name: "ما أهمية الألياف والماء في النظام الغذائي للإنسان؟", ready: true, groups: 1 },
           { id: "5-5", name: "ما تركيب ووظائف أجزاء الجهاز الهضمي؟", ready: true, groups: 1 },
-          { id: "5-6", name: "كيف يحدث الامتصاص؟", ready: true, groups: 1 },
+          { id: "5-6", name: "كيف يحدث الامتصاص؟", ready: true, groups: 2 },
           { id: "5-7", name: "ما أهمية وجود الإنزيمات في الجهاز الهضمي؟", ready: true, groups: 1 } ] },
         { id: "6", name: "الوحدة 6: الجهاز التنفسي", lessons: [
           { id: "6-1", name: "ما تركيب الجهاز التنفسي ووظيفته؟", ready: true, groups: 2 },
@@ -78,7 +78,7 @@ window.PLAN = {
           { id: "4-4", name: "حل أنظمة المعادلات بالحذف", ready: true, groups: 2 } ] },
         { id: "5", name: "الوحدة 5: التطابق والتشابه", lessons: [
           { id: "5-1", name: "الإزاحة", ready: true, groups: 1 }, { id: "5-2", name: "الانعكاس", ready: true, groups: 1 }, { id: "5-3", name: "الدوران", ready: true, groups: 1 },
-          { id: "5-4", name: "تركيب التحويلات الهندسية", ready: true, groups: 1 }, { id: "5-5", name: "فهم الأشكال المتطابقة", ready: true, groups: 1 }, { id: "5-6", name: "التمدد", ready: true, groups: 1 },
+          { id: "5-4", name: "تركيب التحويلات الهندسية", ready: true, groups: 1 }, { id: "5-5", name: "فهم الأشكال المتطابقة", ready: true, groups: 1 }, { id: "5-6", name: "التمدد", ready: true, groups: 2 },
           { id: "5-7", name: "فهم الأشكال المتشابهة", ready: true, groups: 1 }, { id: "5-8", name: "الزوايا والمستقيمات والقواطع", ready: true, groups: 1 }, { id: "5-9", name: "الزوايا الداخلية والخارجية للمثلثات", ready: true, groups: 1 } ] }
       ]
     }
