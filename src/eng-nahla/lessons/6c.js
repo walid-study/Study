@@ -15,7 +15,16 @@ module.exports = {
     { c: "c3", title: "Choosing and comparing",
       body: ["Compare things with the adjectives: heavy, light, cheap, expensive, big, small, modern, old.", "<b>Which is the fastest animal in the world? → The cheetah.</b> · <b>Who is the youngest in your family? → My brother.</b>", "To decide: 'The MyTOUCH is cheaper than the SMART TALK, but it isn't as light.'"],
       between: "'Which … -est?' needs a superlative; 'Who is the youngest?' is answered with a person (my brother).",
-      check: { q: "A: Who is the youngest one in your family? B: ______", o: ["My brother.", "The cheetah.", "It is windy enough.", "70 QR."], a: 0, why: "Who → a person." } }
+      check: { q: "A: Who is the youngest one in your family? B: ______", o: ["My brother.", "The cheetah.", "It is windy enough.", "70 QR."], a: 0, why: "Who → a person." } },
+    { c: "c1", title: "Measurement adjectives and units",
+      body: ["Adjectives for comparing things: <b>heavy / light</b>, <b>big / small</b>, <b>expensive / cheap</b>, <b>modern / old</b>, <b>large</b>.", "Nouns for measurements: <b>weight</b> (heavy/light) → grams (g); <b>length</b> (long/short) and <b>width</b> (wide/narrow) → centimetres (cm).", "Smartphone data in the book: weight 128 g, 135 g, 160 g; length 13 cm or 15 cm; width 6 cm or 8 cm; prices from QAR 279 to QAR 420."],
+      table: { head: ["Noun", "Adjective", "Unit"], rows: [["weight", "heavy / light", "gram (g)"], ["length", "long / short", "centimetre (cm)"], ["width", "wide / narrow", "centimetre (cm)"]] },
+      between: "Ask 'How heavy is it?' → 128 g. 'How long is it?' → 13 cm.",
+      check: { q: "Weight is measured in ______.", o: ["grams", "centimetres", "litres", "degrees"], a: 0, why: "weight → grams (g)." } },
+    { c: "c2", title: "(not) as … as: more examples (LOOK! p. 132)",
+      body: ["<b>John is as tall as Matt.</b> (they have the same height)", "<b>The green dinosaur isn't as big as the yellow dinosaur.</b> (the green one is smaller)", "<b>My smartphone is as modern as my brother's.</b> <b>Mina's laptop isn't as heavy as Linda's.</b>", "Structure: <b>(not) as + adjective + as</b>. It shows similarity (as … as) or difference (not as … as)."],
+      between: "<b>not as big as</b> = <b>smaller than</b>: The green dinosaur isn't as big as the yellow one = The yellow dinosaur is bigger than the green one.",
+      check: { q: "Mina's laptop isn't as heavy as Linda's. This means:", o: ["Linda's laptop is heavier.", "Mina's laptop is heavier.", "They have the same weight.", "Linda has no laptop."], a: 0, why: "not as heavy as = lighter than." } }
   ],
   summary: {
     sections: [

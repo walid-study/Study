@@ -15,7 +15,12 @@ module.exports = {
     { c: "c1", title: "Language functions: matching questions with answers",
       body: ["<b>Do you like …?</b> → Yes, I do / Not really. <b>Let's …!</b> → Great idea! / We can't. It's dangerous. <b>Who …?</b> → a person. <b>Where …?</b> → a place. <b>When …?</b> → In July. <b>How much …?</b> → 70 QR. <b>What time …?</b> → From nine to six o'clock."],
       between: "Match the question word first (Who → person, Where → place, When → time, How much → price).",
-      check: { q: "A: How much is the ticket? B: ______", o: ["70 QR", "In July", "a poet", "It's windy."], a: 0, why: "How much → price." } }
+      check: { q: "A: How much is the ticket? B: ______", o: ["70 QR", "In July", "a poet", "It's windy."], a: 0, why: "How much → price." } },
+    { c: "c4", title: "Grammar summary for Modules 6 and 7",
+      body: ["<b>-ing form</b>: after like / love / enjoy / hate / can't stand; after prepositions (good at cooking); after go (go fishing); as a subject (Playing tennis is fun).", "<b>too + adjective (+ to + verb)</b>, <b>adjective + enough (+ to + verb)</b>, <b>enough + noun</b>.", "<b>Comparative</b>: adjective + -er / more + adjective + than. <b>Superlative</b>: the + adjective + -est / the most + adjective. <b>(not) as … as</b>.", "<b>Prepositions of time</b>: in, on, at, during, from … to, after.", "<b>Relative clauses</b>: who (people), which (things), that (both), where (places)."],
+      table: { head: ["Grammar point", "Example"], rows: [["-ing form", "I hate watching TV."], ["too / enough", "It's too expensive. / It's warm enough."], ["comparative", "The cheetah is faster than the lion."], ["superlative", "The giraffe is the tallest animal."], ["as … as", "John is as tall as Matt."], ["time prepositions", "on Mondays, in July, during summer"], ["relative clauses", "a place where you can see paintings"]] },
+      between: "In a grammar question, find the clue word first: than → comparative; the … in the world → superlative; where → place; who → person.",
+      check: { q: "She is good at ______.", o: ["swimming", "swim", "swims", "swam"], a: 0, why: "preposition (at) + verb-ing." } }
   ],
   summary: { sections: [{ h: "Unseen reading", list: ["Main idea · word meaning · short answers copied from the text · True / False."] }, { h: "Question words", list: ["Who → person · Where → place · When → time · How much → price."] }], between: ["Read the questions before the text."] },
   drills: E => [

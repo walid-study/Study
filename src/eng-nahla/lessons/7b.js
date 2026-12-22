@@ -15,7 +15,16 @@ module.exports = {
     { c: "c2", title: "Relative clauses with where",
       body: ["<b>where</b> is used for places: A gallery is a place <b>where</b> you can see many paintings. That's the restaurant <b>where</b> we had lunch yesterday.", "<b>who</b> = people · <b>which</b> = things / animals · <b>where</b> = places · <b>that</b> can replace who or which."],
       between: "'That is the restaurant <u>which</u> we ate' is wrong → the restaurant <b>where</b> we ate last night.",
-      check: { q: "An art gallery is a place ______ you can see artwork.", o: ["where", "who", "which", "when"], a: 0, why: "where for a place." } }
+      check: { q: "An art gallery is a place ______ you can see artwork.", o: ["where", "who", "which", "when"], a: 0, why: "where for a place." } },
+    { c: "c4", title: "London places: who/where answers",
+      body: ["<b>Camden Market (CM)</b>: a place where you can find <b>cheap clothes and furniture</b> and souvenirs; take the underground (Northern line) and get off at Camden Town.", "<b>National Gallery (NG)</b>: a place where you can <b>see paintings</b> (Leonardo da Vinci, Van Gogh, Monet). It is in <b>Trafalgar Square</b>, where you can <b>relax and take beautiful photos</b>. The closest station is <b>Leicester Square</b>.", "<b>Tower of London (TL)</b>: a castle where you can <b>learn about the past</b> (history of London), see jewellery and coins, and visit the <b>gift shop</b>. Take the <b>District or Circle line</b> to Tower Hill station."],
+      table: { head: ["Statement", "Place"], rows: [["a place where you can see paintings", "National Gallery"], ["a place where you can learn more about the past", "Tower of London"], ["closest station: Leicester Square", "National Gallery"], ["a place for cheap clothes and furniture", "Camden Market"], ["take the Circle line", "Tower of London"]] },
+      between: "Each place is described with <b>where</b>: a place where you can …",
+      check: { q: "Which place is a castle where you can learn about history?", o: ["The Tower of London", "The National Gallery", "Camden Market", "Trafalgar Square"], a: 0, why: "The Tower of London is a castle about London's history." } },
+    { c: "c2", title: "Relative clauses: more examples (LOOK! p. 133)",
+      body: ["<b>A gallery is a place where you can see many paintings.</b>", "<b>That's the restaurant where we had lunch yesterday.</b>", "Camden Market is a place <b>where</b> you can go for a walk and do some shopping. The Tower of London is a castle <b>where</b> you can learn about the history of London.", "who → people; which → things and animals; <b>where → places</b>; that → people or things."],
+      between: "After 'where' we usually put a subject + verb: a place where <b>you can see</b> paintings.",
+      check: { q: "A market is a place ______ you can buy things.", o: ["where", "who", "which", "whose"], a: 0, why: "where for places." } }
   ],
   summary: {
     sections: [

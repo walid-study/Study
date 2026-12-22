@@ -15,7 +15,15 @@ module.exports = {
     { c: "c5", title: "Model film review",
       body: ["<b>Finding Nemo (2003) is an animated adventure film. The main characters are Nemo, a little clownfish, and his father Marlin. Marlin travels across the ocean to find his lost son. It is a very funny film and the music is great. Although the film is quite long, the ending is wonderful. It is a fantastic way to spend an evening, so you should watch it with your family. Don't miss it!</b>"],
       between: "Check: title and year, type, characters, story, opinion, contrast, recommendation."
-    }
+    },
+    { c: "c4", title: "Kung Fu Panda 3: the story",
+      body: ["Kung Fu Panda 3 (2016) is an <b>animated adventure</b> film, the third in the Kung Fu Panda series.", "<b>Directors</b>: Alessandro Carloni and Jennifer Yuh. <b>Main characters</b>: Po, Li, Shifu, Tigress, Kai and Monkey.", "In this film, <b>Po meets his father, Li</b>, for the first time after many years. However, a bad kung fu master, <b>Kai</b>, also appears. He tries to harm everyone.", "Po becomes a true master of <b>chi</b>, which is the energy in living things. Then he meets Kai to fight him and <b>save everyone</b>."],
+      between: "The review answers questions: What's the title? When did it come out? What type of film is it? Who directed it? Who are the main characters? What's the film about? Why do you like it?",
+      check: { q: "What is chi?", o: ["the energy in living things", "a bad kung fu master", "Po's father", "a kind of film"], a: 0, why: "Chi is the energy in living things." } },
+    { c: "c2", title: "Grammar and words in a film review",
+      body: ["Opinion adjectives: <b>fantastic, funny, full of action, amazing, wonderful, boring, terrible, popular, interesting</b>.", "<b>Although</b> the writer thought the film was short, the ending is amazing. <b>Although</b> = contrast (but).", "<b>so</b> shows the result: It's a wonderful way to spend an evening, <b>so</b> you should watch it.", "Relative pronouns: The actor <b>who</b> plays in the film is …; the film <b>which</b> came out in 2016 …"],
+      between: "Use the present tense to describe the story ('Po meets his father') and the past for the year the film came out.",
+      check: { q: "The film was very good, ______ it was quite long.", o: ["although", "so", "because", "when"], a: 0, why: "although shows contrast." } }
   ],
   summary: {
     sections: [
