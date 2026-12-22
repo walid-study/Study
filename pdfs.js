@@ -966,5 +966,7 @@ window.PDFS = {
  "faisal/sci/6-5-g3": "pdf/sci-6-5-g3.pdf",
  "faisal/sci/6-5-g3-key": "pdf/sci-6-5-g3-key.pdf",
  "faisal/sci/8-1-g3": "pdf/sci-8-1-g3.pdf",
- "faisal/sci/8-1-g3-key": "pdf/sci-8-1-g3-key.pdf"
+ "faisal/sci/8-1-g3-key": "pdf/sci-8-1-g3-key.pdf",
+ "faisal/math/5-3-g2": "pdf/math-5-3-g2.pdf",
+ "faisal/math/5-3-g2-key": "pdf/math-5-3-g2-key.pdf"
 };
