@@ -259,18 +259,18 @@ window.PLAN = {
           { id: "5-6", name: "كيف يحدث الامتصاص؟", ready: true, groups: 2 },
           { id: "5-7", name: "ما أهمية وجود الإنزيمات في الجهاز الهضمي؟", ready: true, groups: 2 } ] },
         { id: "6", name: "الوحدة 6: الجهاز التنفسي", lessons: [
-          { id: "6-1", name: "ما تركيب الجهاز التنفسي ووظيفته؟", ready: true, groups: 2 },
+          { id: "6-1", name: "ما تركيب الجهاز التنفسي ووظيفته؟", ready: true, groups: 3 },
           { id: "6-2", name: "كيف تقيس سعة الرئتين؟", ready: true, groups: 1 },
           { id: "6-3", name: "كيف تكشف عن ثاني أكسيد الكربون في هواء الزفير؟", ready: true, groups: 2 },
           { id: "6-4", name: "كيف تتم تهوية الرئتين؟", ready: true, groups: 2 },
-          { id: "6-5", name: "كيف يحدث تبادل الغازات مع الدم؟", ready: true, groups: 2 },
+          { id: "6-5", name: "كيف يحدث تبادل الغازات مع الدم؟", ready: true, groups: 3 },
           { id: "6-7", name: "كيف يمكن الحفاظ على صحة الرئتين؟", ready: true, groups: 3 } ] },
         { id: "7", name: "الوحدة 7: انعكاس الضوء", lessons: [
           { id: "7-1", name: "كيف ينعكس الضوء؟", ready: true, groups: 2 },
           { id: "7-2", name: "ما خصائص الصور المتكونة في المرآة المستوية؟", ready: true, groups: 2 },
           { id: "7-3", name: "كيف تحرّك ضوءًا باستخدام مرايا مستوية؟", ready: true, groups: 1 } ] },
         { id: "8", name: "الوحدة 8: انكسار الضوء", lessons: [
-          { id: "8-1", name: "كيف يمكنك ملاحظة انكسار الضوء؟", ready: true, groups: 2 },
+          { id: "8-1", name: "كيف يمكنك ملاحظة انكسار الضوء؟", ready: true, groups: 3 },
           { id: "8-2", name: "كيف تبدو الأجسام الموجودة تحت الماء؟", ready: true, groups: 2 },
           { id: "8-3", name: "كيف تستخدم الانكسار لتشاهد الأشياء؟", ready: true, groups: 1 } ] }
       ]
