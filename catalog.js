@@ -432,7 +432,7 @@ window.PLAN = {
               "id": "2-1",
               "name": "خُلُق النبي ﷺ (شرح وحفظ)",
               "ready": true,
-              "groups": 2
+              "groups": 3
             }
           ]
         },
@@ -444,7 +444,7 @@ window.PLAN = {
               "id": "3-1",
               "name": "الإيمان بالقدر",
               "ready": true,
-              "groups": 1
+              "groups": 2
             }
           ]
         },
@@ -480,7 +480,7 @@ window.PLAN = {
               "id": "6-1",
               "name": "الإحسان",
               "ready": true,
-              "groups": 1
+              "groups": 2
             }
           ]
         }
