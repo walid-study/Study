@@ -566,13 +566,13 @@ window.PLAN = {
       exam: "نطاق اختبار منتصف الفصل الدراسي الثاني (مؤقت: حسب مواصفات العام الماضي، ويُحدَّث عند صدور مواصفات هذا العام). أُضيفت كل دروس الوحدتين 5 و6 بما فيها 5-5 و5-10 و6-7 و6-10 (بطلب وليد)، وقد تُعدَّل حسب الخطة الجديدة.",
       units: [
         { id: "5", name: "الوحدة 5: تمثيل وحل المعادلات والمتباينات", lessons: [
-          { id: "5-1", name: "فهم المعادلات والحلول", ready: true, groups: 3 }, { id: "5-2", name: "تطبيق خواص المساواة", ready: true, groups: 3 }, { id: "5-3", name: "كتابة وحل معادلات الجمع والطرح", ready: true, groups: 4 },
-          { id: "5-4", name: "كتابة وحل معادلات الضرب والقسمة", ready: true, groups: 3 }, { id: "5-5", name: "كتابة وحل معادلات تتضمن أعداداً نسبية", ready: true, groups: 3 }, { id: "5-6", name: "فهم وكتابة المتباينات", ready: true, groups: 3 }, { id: "5-7", name: "حل المتباينات", ready: true, groups: 3 },
-          { id: "5-8", name: "فهم المتغيرات التابعة والمستقلة", ready: true, groups: 2 }, { id: "5-9", name: "استعمال الأنماط لكتابة وحل المعادلات", ready: true, groups: 3 }, { id: "5-10", name: "الربط بين الجداول والتمثيلات البيانية والمعادلات", ready: true, groups: 2 } ] },
+          { id: "5-1", name: "فهم المعادلات والحلول", ready: true, groups: 4 }, { id: "5-2", name: "تطبيق خواص المساواة", ready: true, groups: 4 }, { id: "5-3", name: "كتابة وحل معادلات الجمع والطرح", ready: true, groups: 4 },
+          { id: "5-4", name: "كتابة وحل معادلات الضرب والقسمة", ready: true, groups: 4 }, { id: "5-5", name: "كتابة وحل معادلات تتضمن أعداداً نسبية", ready: true, groups: 3 }, { id: "5-6", name: "فهم وكتابة المتباينات", ready: true, groups: 4 }, { id: "5-7", name: "حل المتباينات", ready: true, groups: 3 },
+          { id: "5-8", name: "فهم المتغيرات التابعة والمستقلة", ready: true, groups: 3 }, { id: "5-9", name: "استعمال الأنماط لكتابة وحل المعادلات", ready: true, groups: 3 }, { id: "5-10", name: "الربط بين الجداول والتمثيلات البيانية والمعادلات", ready: true, groups: 2 } ] },
         { id: "6", name: "الوحدة 6: فهم واستعمال النسبة والمعدل", lessons: [
-          { id: "6-1", name: "فهم النسب", ready: true, groups: 2 }, { id: "6-2", name: "تكوين نسب متكافئة", ready: true, groups: 3 }, { id: "6-3", name: "مقارنة النسب", ready: true, groups: 2 },
+          { id: "6-1", name: "فهم النسب", ready: true, groups: 3 }, { id: "6-2", name: "تكوين نسب متكافئة", ready: true, groups: 3 }, { id: "6-3", name: "مقارنة النسب", ready: true, groups: 2 },
           { id: "6-4", name: "تمثيل النسب بيانياً", ready: true, groups: 2 }, { id: "6-5", name: "فهم المعدلات ومعدلات الوحدة", ready: true, groups: 3 }, { id: "6-6", name: "مقارنة معدلات الوحدة", ready: true, groups: 2 },
-          { id: "6-7", name: "حل مسائل تتضمن معدل الوحدة", ready: true, groups: 1 }, { id: "6-8", name: "التبرير المنطقي للنسب: تحويل الوحدات الإنجليزية", ready: true, groups: 2 }, { id: "6-9", name: "التبرير المنطقي للنسب: تحويل الوحدات المترية", ready: true, groups: 2 }, { id: "6-10", name: "الربط بين النظام المتري والنظام الإنجليزي", ready: true, groups: 2 } ] }
+          { id: "6-7", name: "حل مسائل تتضمن معدل الوحدة", ready: true, groups: 2 }, { id: "6-8", name: "التبرير المنطقي للنسب: تحويل الوحدات الإنجليزية", ready: true, groups: 3 }, { id: "6-9", name: "التبرير المنطقي للنسب: تحويل الوحدات المترية", ready: true, groups: 3 }, { id: "6-10", name: "الربط بين النظام المتري والنظام الإنجليزي", ready: true, groups: 2 } ] }
       ]
     }
   },
