@@ -266,7 +266,7 @@ window.PLAN = {
           { id: "6-5", name: "كيف يحدث تبادل الغازات مع الدم؟", ready: true, groups: 3 },
           { id: "6-7", name: "كيف يمكن الحفاظ على صحة الرئتين؟", ready: true, groups: 3 } ] },
         { id: "7", name: "الوحدة 7: انعكاس الضوء", lessons: [
-          { id: "7-1", name: "كيف ينعكس الضوء؟", ready: true, groups: 2 },
+          { id: "7-1", name: "كيف ينعكس الضوء؟", ready: true, groups: 3 },
           { id: "7-2", name: "ما خصائص الصور المتكونة في المرآة المستوية؟", ready: true, groups: 2 },
           { id: "7-3", name: "كيف تحرّك ضوءًا باستخدام مرايا مستوية؟", ready: true, groups: 1 } ] },
         { id: "8", name: "الوحدة 8: انكسار الضوء", lessons: [
