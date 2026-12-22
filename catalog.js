@@ -595,7 +595,7 @@ window.PLAN = {
               "id": "1-2",
               "name": "الكلمة والجملة (النحو): ظرف الزمان وظرف المكان",
               "ready": true,
-              "groups": 1
+              "groups": 2
             }
           ]
         },
@@ -625,13 +625,13 @@ window.PLAN = {
               "id": "3-1",
               "name": "القراءة: «النخيل»",
               "ready": true,
-              "groups": 2
+              "groups": 3
             },
             {
               "id": "3-2",
               "name": "الكلمة والجملة (النحو): حروف العطف",
               "ready": true,
-              "groups": 1
+              "groups": 2
             }
           ]
         },
