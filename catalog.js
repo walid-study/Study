@@ -84,6 +84,18 @@ window.PLAN = {
     }
   },
   nahla: {
+    sci: {
+      subj: "علوم الصف السادس",
+      exam: "نطاق اختبار منتصف الفصل الدراسي الثاني (مؤقت: حسب مواصفات العام الماضي، ويُحدَّث عند صدور مواصفات هذا العام). دروس الوحدة 6 (النظام الشمسي) خارج النطاق حالياً بانتظار الخطة الجديدة. الدرس 4.4 (الجاذبية على الكواكب) إثرائي ومستبعد.",
+      units: [
+        { id: "4", name: "الوحدة 4: تأثيرات القوى", lessons: [
+          { id: "4-1", name: "ما قوى التلامس وقوى التأثير عن بعد؟", ready: true, groups: 1 }, { id: "4-2", name: "ما تأثير قوة الجاذبية في الأجسام؟", ready: true, groups: 1 }, { id: "4-3", name: "ما الفرق بين الكتلة والوزن؟", ready: true, groups: 1 },
+          { id: "4-5", name: "كيف نستطيع تمثيل القوى المؤثرة في الأجسام الساكنة والمتحركة؟", ready: true, groups: 1 }, { id: "4-6", name: "كيف يمكننا قياس السرعة والتسارع؟", ready: true, groups: 1 } ] },
+        { id: "5", name: "الوحدة 5: النمو والتطور في النباتات", lessons: [
+          { id: "5-1", name: "ما أجزاء الزهرة؟", ready: true, groups: 1 }, { id: "5-2", name: "ما المراحل المختلفة في دورة حياة النباتات الزهرية؟", ready: true, groups: 1 }, { id: "5-3", name: "كيف تساعد الرياح أو الحيوانات على التلقيح؟", ready: true, groups: 1 },
+          { id: "5-4", name: "ما المدى الذي تصل إليه البذور بواسطة طرق الانتشار المختلفة؟", ready: true, groups: 1 }, { id: "5-5", name: "كيف يساعد تركيب البذور على انتشارها؟", ready: true, groups: 1 } ] }
+      ]
+    },
     eng: {
       lang: "en",
       exam: "نطاق اختبار منتصف الفصل الدراسي الثاني (مؤقت: حسب مواصفات العام الماضي، ويُحدَّث عند صدور مواصفات هذا العام): Module 6 و Module 7. الاستماع والمحادثة الشفهية والدروس الإثرائية خارج المنصة.",
@@ -265,6 +277,38 @@ window.REFS = {
       { name: "مواضيع الكتابة (1)", desc: "", path: "refs/eng-atiya/391-1.pdf" },
       { name: "مواضيع الكتابة (2)", desc: "صورة", path: "refs/eng-atiya/391-2.jpg" },
       { name: "مواضيع الكتابة (3)", desc: "", path: "refs/eng-atiya/391-3.pdf" } ] }
+  ],
+  "nahla/sci": [
+    { cat: "الكتاب", items: [
+      { name: "كتاب العلوم للسادس، الفصل الثاني: الجزء الأول (الوحدتان 4 و5)", desc: "نسخة مصغّرة", path: "refs/science/g6-book-1.pdf" } ] },
+    { cat: "الخطة والمواصفات (للعام الماضي، مرجع مؤقت)", items: [
+      { name: "مواصفات اختبار منتصف الفصل الثاني (العلوم للسادس)", desc: "الوحدتان 4 و5، 30 درجة، من العام الماضي", path: "refs/science/g6-specs-646.pdf" },
+      { name: "الخطة الفصلية للعلوم، الفصل الثاني", desc: "من العام الماضي", path: "refs/science/g6-plan-373.pdf" } ] },
+    { cat: "أوراق المدارس والاختبارات", items: [
+      { name: "إثراء ودعم الفرقان (1)", desc: "", path: "refs/science/g6-ws-371-1.pdf" },
+      { name: "إثراء ودعم الفرقان (2)", desc: "", path: "refs/science/g6-ws-371-2.pdf" },
+      { name: "تدريبات مسيعيد العلاجية (1)", desc: "", path: "refs/science/g6-ws-4634-1.pdf" },
+      { name: "تدريبات مسيعيد العلاجية (2)", desc: "", path: "refs/science/g6-ws-4634-2.pdf" },
+      { name: "أوراق الأندلس (1)", desc: "", path: "refs/science/g6-ws-4679-1.pdf" },
+      { name: "أوراق الأندلس (2)", desc: "", path: "refs/science/g6-ws-4679-2.pdf" },
+      { name: "أوراق الأندلس (3)", desc: "", path: "refs/science/g6-ws-4679-3.pdf" },
+      { name: "أوراق الأندلس (4)", desc: "", path: "refs/science/g6-ws-4679-4.pdf" },
+      { name: "اختبار قصير الأندلس للبنين (1)", desc: "", path: "refs/science/g6-ws-5516-1.pdf" },
+      { name: "اختبار قصير الأندلس للبنين (2)", desc: "", path: "refs/science/g6-ws-5516-2.pdf" },
+      { name: "تدريبات إثرائية الوحدة 4 (1)", desc: "", path: "refs/science/g6-ws-1578-1.pdf" },
+      { name: "تدريبات إثرائية الوحدة 4 (2)", desc: "", path: "refs/science/g6-ws-1578-2.pdf" },
+      { name: "أوراق عمل إثرائية (1)", desc: "", path: "refs/science/g6-ws-1580-1.pdf" },
+      { name: "أوراق عمل إثرائية (2)", desc: "", path: "refs/science/g6-ws-1580-2.pdf" },
+      { name: "أوراق العمل الإثرائية (5542)", desc: "", path: "refs/science/g6-ws-5542.pdf" },
+      { name: "تدريبات الوحدتين 4 و5 (1582)", desc: "ملف ممسوح ضوئياً", path: "refs/science/g6-ws-1582.pdf" } ] },
+    { cat: "حلول أسئلة الكتاب", items: [
+      { name: "حل وحدة تأثيرات القوى", desc: "", path: "refs/science/g6-sol-1570.pdf" },
+      { name: "حل الوحدة الخامسة (1)", desc: "", path: "refs/science/g6-sol-1507-1.pdf" },
+      { name: "حل الوحدة الخامسة (2)", desc: "", path: "refs/science/g6-sol-1507-2.pdf" } ] },
+    { cat: "الملازم والملخصات", items: [
+      { name: "ملخص الجاذبية", desc: "", path: "refs/science/g6-sum-1508.pdf" },
+      { name: "ملخص الوحدة الرابعة", desc: "", path: "refs/science/g6-sum-1509.pdf" },
+      { name: "ملخص الوحدة الخامسة", desc: "", path: "refs/science/g6-sum-1511.pdf" } ] }
   ],
   "nahla/math": [
   {
