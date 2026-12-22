@@ -548,14 +548,14 @@ window.PLAN = {
       units: [
         { id: "6", name: "Module 6: What's it like?", lessons: [
           { id: "6a", name: "Free-time activities and Top Stars", ready: true, groups: 3 },
-          { id: "6b", name: "Our world: amazing records", ready: true, groups: 2 },
+          { id: "6b", name: "Our world: amazing records", ready: true, groups: 3 },
           { id: "6c", name: "Let's talk: comparing smartphones", ready: true, groups: 1 },
           { id: "6d", name: "Project: writing about a country", ready: true, groups: 1 },
           { id: "6e", name: "Reading Time: Safety first!", ready: true, groups: 1 } ] },
         { id: "7", name: "Module 7: Did you know?", lessons: [
-          { id: "7a", name: "Quiz and Top Stars: weather, time and inventors", ready: true, groups: 3 },
+          { id: "7a", name: "Quiz and Top Stars: weather, time and inventors", ready: true, groups: 4 },
           { id: "7b", name: "Our world: exploring London", ready: true, groups: 2 },
-          { id: "7c", name: "Let's talk: jobs and creative people", ready: true, groups: 1 },
+          { id: "7c", name: "Let's talk: jobs and creative people", ready: true, groups: 2 },
           { id: "7d", name: "Project: writing a film review", ready: true, groups: 1 } ] },
         { id: "x", name: "تدريب للاختبار (قراءة خارجية وأسئلة عامة)", pill: "ملخص تدريب الاختبار", lessons: [
           { id: "ex", name: "Unseen reading and general questions", ready: true, groups: 1 } ] }
