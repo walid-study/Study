@@ -35,6 +35,7 @@ function question(Q, i, key) {
   if (rows.length) h += `<table><tr><th></th>${Q.cols.map(c => `<th>${c}</th>`).join("")}</tr>${rows.map(r => `<tr><th>${r.label}</th>${Q.cols.map((c, j) => `<td class="e">${key ? `<span class="ans">${r.model[j]}</span>` : ""}</td>`).join("")}</tr>`).join("")}</table>`;
   const rest = Q.items.filter(x => x.k !== "row"), multi = rest.length > 1;
   rest.forEach((it, j) => { h += `<div class="${multi || Q.q ? "part" : ""}">${multi ? `<b>${"abcdefgh"[j]}.</b> ` : ""}${item(it, Q, key)}</div>` });
+  if (key && Q.unv) h += `<div class="src" style="color:#a15c00;font-weight:700">${EN ? "⚠ UNVERIFIED answer" : "⚠ إجابة غير مؤكدة"}: ${Q.unv}</div>`;
   if (key) h += `<div class="src">${EN ? "Source" : "المصدر"}: ${Q.src}</div>`;
   return h + "</div>";
 }

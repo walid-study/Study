@@ -4,6 +4,7 @@
 //   tf   | ... | العبارة | ص أو خ | التصحيح
 //   num  | ... | السؤال | إجابة مقبولة ;; إجابة ;; ... | الإجابة المعروضة   (إجابة قصيرة: رقم أو معادلة)
 //   essay| ... | السؤال | الإجابة النموذجية
+//   سؤال إجابته غير مؤكدة: أضف  | unv=سبب الشك  (يظهر في لوحة الأهل ومفتاح الطباعة فقط، وليس للطالب)
 //   مثال صورة: أضف في آخر السطر  | img=img/xxx.jpg
 // الأسطر التي تبدأ بـ # أو @ للتعليقات والإعدادات: @src نص المصدر  ،  @pri رقم الأولوية
 const fs = require("fs");
@@ -19,6 +20,7 @@ function load(file, defaults) {
     if (ln.startsWith("@pri ")) { pri = +ln.slice(5); return }
     const f = ln.split(" | ").map(x => x.trim()); let img = null;
     const im = f.findIndex(x => x.startsWith("img=")); if (im > 0) { img = f[im].slice(4); f.splice(im, 1) }
+    let unv = null; const uv = f.findIndex(x => x.startsWith("unv=")); if (uv > 0) { unv = f[uv].slice(4); f.splice(uv, 1) }
     const [L, ty, c] = f; let q;
     try {
       if (ty === "mcq") { const o = f[4].split(" ;; ").map(fx), a = +f[5] - 1; if (!(a >= 0 && a < o.length)) throw new Error("إجابة"); q = Q.mcq(c, src, fx(f[3]), o, a, f[6] ? fx(f[6]) : "") }
@@ -28,6 +30,7 @@ function load(file, defaults) {
       else throw new Error("نوع");
     } catch (e) { throw new Error(`${file}:${i + 1}: ${e.message}: ${ln.slice(0, 60)}`) }
     if (img) q.img = img;
+    if (unv) q.unv = fx(unv);
     out.push(Object.assign({ l: L.split(",").map(s => s.trim()) }, q, { l: L.split(",").map(s => s.trim()) }));
   });
   return { pri, make: () => out };

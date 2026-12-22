@@ -100,3 +100,5 @@ a.tile{text-decoration:none}
 /* مادة الإنجليزي: المحتوى من اليسار إلى اليمين */
 .en .card,.en .q,.en .sum,.en .list .ans,.en .focus{direction:ltr;text-align:left}
 .en .card ul,.en .sum ul{padding-inline-start:20px}
+
+.unv{background:#fff3cd;color:#7a5200;border:1px solid #e0b100;border-radius:8px;padding:4px 8px;margin-bottom:6px;font-size:13px;font-weight:700}

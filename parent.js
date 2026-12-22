@@ -191,7 +191,8 @@ function kidAns(Dx, it, a) {
 function ansCard(Dx, it, at, showOv) {
   const s = scoreItem(it, at.a[it.id], at.r[it.id], at.ov[it.id]); const cls = s === 1 ? 'ok' : s === 0.5 ? 'half' : s === 0 ? 'no' : '';
   const self = at.r[it.id], txt = it.k === 'text' || it.k === 'row', kn = esc(kidBy(at.kid).name), lab = v => v === 1 ? 'صحيحة' : v === 0.5 ? 'ناقصة' : 'خاطئة';
-  return `<div class="ans ${cls}"><div class="meta">الدرس ${esc(at.l)} · المجموعة ${it.g} · ${Dx.TY[it.type]} · ${Dx.CON[it.cc]} · المصدر: ${esc(it.src)}</div>
+  const unv = Dx.QBY[it.qid] && Dx.QBY[it.qid].unv, unvH = unv ? `<div class="unv">⚠ إجابة غير مؤكدة: ${unv}</div>` : '';
+  return `<div class="ans ${cls}">${unvH}<div class="meta">الدرس ${esc(at.l)} · المجموعة ${it.g} · ${Dx.TY[it.type]} · ${Dx.CON[it.cc]} · المصدر: ${esc(it.src)}</div>
   <div style="font-weight:700">${Dx.itemText(it)}</div><div class="kid">${kidAns(Dx, it, at.a[it.id])}</div>
   <div class="model"><b>${txt ? 'النموذجية' : 'الصحيحة'}: </b>${Dx.rightAns(it)}</div>
   ${txt && showOv ? `<div class="muted" style="margin-top:6px">تقييم ${kn} لنفسه: ${self == null ? 'لم يقيّم' : lab(self)}${at.ov[it.id] != null ? ` · تقييمك: ${lab(at.ov[it.id])}` : ''}</div>
