@@ -1098,5 +1098,7 @@ window.PDFS = {
  "atiya/eng/7b-g3": "pdf/atiya-eng-7b-g3.pdf",
  "atiya/eng/7b-g3-key": "pdf/atiya-eng-7b-g3-key.pdf",
  "atiya/eng/7c-g2": "pdf/atiya-eng-7c-g2.pdf",
- "atiya/eng/7c-g2-key": "pdf/atiya-eng-7c-g2-key.pdf"
+ "atiya/eng/7c-g2-key": "pdf/atiya-eng-7c-g2-key.pdf",
+ "nahla/math/5-5-g3": "pdf/nahla-math-5-5-g3.pdf",
+ "nahla/math/5-5-g3-key": "pdf/nahla-math-5-5-g3-key.pdf"
 };
