@@ -11,7 +11,15 @@ module.exports = {
     { c: "c3", title: "Asking about the weather",
       body: ["<b>What was the weather like?</b> → It was cloudy.", "<b>How was it?</b> → It was great. (about an experience, not the weather)"],
       between: "'What was the weather like?' asks about the weather. 'How was the amusement park?' asks about how good it was.",
-      check: { q: "What was the weather like in London? ______", o: ["It was raining.", "It was great.", "At the park.", "Yes, it was."], a: 0, why: "Weather answer." } }
+      check: { q: "What was the weather like in London? ______", o: ["It was raining.", "It was great.", "At the park.", "Yes, it was."], a: 0, why: "Weather answer." } },
+    { c: "c1", title: "Weather words in more detail (p. 72)",
+      body: ["Five weather sentences in the past: <b>It was cloudy.</b> · <b>It was raining.</b> · <b>It was sunny.</b> · <b>It was windy.</b> · <b>It was snowing.</b>", "Notice the difference: <b>It was sunny / cloudy / windy</b> (adjectives) but <b>It was raining / snowing</b> (verb + -ing).", "The map activity: look at a map of cities (<b>Grand Forks, New York City, Chicago, Sacramento, Washington, DC</b>) and match pictures 1-5 with the weather: <b>windy, raining, cloudy, snowing, sunny</b>."],
+      between: "The same words are used in the Workbook (p. 74): look at the pictures and complete <b>It was ______.</b>",
+      check: { q: "'It was ______.' Which word is NOT a correct ending?", o: ["rain", "windy", "sunny", "cloudy"], a: 0, why: "It was raining (not 'rain')." } },
+    { c: "c3", title: "Pair work: weather questions (p. 72, activity 3)",
+      body: ["Ask and answer with a partner: <b>What was the weather like in New York City?</b> → <b>It was cloudy.</b>", "Then: <b>What was the weather like in…?</b> (another city on the map).", "Workbook (p. 74): look at a map of Canada (<b>Victoria, Regina, Edmonton, Ottawa, Winnipeg</b>) and tick <b>Yes</b> or <b>No</b>: It was raining in Victoria. It was windy in Regina. It was snowing in Edmonton. It was cloudy in Ottawa. It was sunny in Winnipeg."],
+      between: "Use the question 'What was the weather like…?' for weather, and 'How was it?' for opinions.",
+      check: { q: "What was the weather like on Saturday? ______", o: ["It was windy.", "It was great.", "I was at the park.", "Yes, it was."], a: 0, why: "weather answer." } }
   ],
   summary: { sections: [{ h: "Words", list: ["sunny, cloudy, windy, raining, snowing."] }, { h: "Questions", list: ["What was the weather like? It was ...", "How was it? It was great."] }], between: ["Weather questions get weather answers."] },
   drills: E => [
