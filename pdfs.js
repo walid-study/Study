@@ -1162,5 +1162,7 @@ window.PDFS = {
  "atiya/sci/4-1-g3": "pdf/atiya-sci-4-1-g3.pdf",
  "atiya/sci/4-1-g3-key": "pdf/atiya-sci-4-1-g3-key.pdf",
  "atiya/sci/5-1-g2": "pdf/atiya-sci-5-1-g2.pdf",
- "atiya/sci/5-1-g2-key": "pdf/atiya-sci-5-1-g2-key.pdf"
+ "atiya/sci/5-1-g2-key": "pdf/atiya-sci-5-1-g2-key.pdf",
+ "atiya/sci/4-3-g2": "pdf/atiya-sci-4-3-g2.pdf",
+ "atiya/sci/4-3-g2-key": "pdf/atiya-sci-4-3-g2-key.pdf"
 };
