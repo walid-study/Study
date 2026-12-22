@@ -11,7 +11,15 @@ module.exports = {
     { c: "c5", title: "Writing: instructions",
       body: ["Write five sentences. Use <b>First, Then, Next, Finally</b> and verbs like take, cut, glue, use, decorate, make.", "Example: First, take an empty can. Then, clean it. Next, cover it with paper. Finally, decorate it with stickers."],
       between: "A comma follows each sequence word: First, take ...",
-      check: { q: "Choose the best first step to make a pencil holder.", o: ["First, take an empty can.", "Finally, put your pens in it.", "Next, decorate it.", "Then, clean it."], a: 0, why: "First step." } }
+      check: { q: "Choose the best first step to make a pencil holder.", o: ["First, take an empty can.", "Finally, put your pens in it.", "Next, decorate it.", "Then, clean it."], a: 0, why: "First step." } },
+    { c: "c4", title: "Fill the sequence words (p. 85)",
+      body: ["The instructions with the missing words: <b>1. Take an empty cereal box. 2. First, use a pencil and a ruler to draw two rectangles of the same size (4 cm × 15 cm) on the plain side of the box. 3. Next, cut out the two rectangles and glue them together. The coloured sides have to be on the outside. 4. Then, use a hole punch to make a hole at the top of your bookmark. 5. Finally, put a piece of string or ribbon through the hole and tie it. You can decorate your bookmark with stickers too!</b>", "Words in the box: <b>Finally · Then · First · Next</b>. Materials: <b>scissors, pencil, ruler, glue, string or ribbon, cereal box, hole punch</b>."],
+      between: "The order of the sequence words follows the steps: First → Next → Then → Finally.",
+      check: { q: "What do you use to make a hole at the top of the bookmark?", o: ["A hole punch", "Scissors", "A ruler", "Glue"], a: 0, why: "use a hole punch to make a hole." } },
+    { c: "c5", title: "Presenting your bookmark (p. 85, activity 2)",
+      body: ["Show your bookmark to the class and say how you made it, in the <b>past tense</b>: <b>I took an empty cereal box. First, I used a pencil and a ruler to…</b>", "Verb changes: take → <b>took</b>, use → <b>used</b>, draw → <b>drew</b>, cut → <b>cut</b>, glue → <b>glued</b>, put → <b>put</b>, tie → <b>tied</b>.", "Use instructions (imperative) when you give directions; use the past tense when you tell what you did."],
+      between: "Instructions: 'Take an empty cereal box.' Report: 'I took an empty cereal box.'",
+      check: { q: "I ______ an empty cereal box. (take)", o: ["took", "take", "taked", "taking"], a: 0, why: "take → took." } }
   ],
   summary: { sections: [{ h: "Instruction writing", list: ["First, Then, Next, Finally + comma.", "Start each step with a verb.", "Five sentences, correct spelling and punctuation."] }], between: ["Order matters: first → last."] },
   drills: E => [
