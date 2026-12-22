@@ -1048,5 +1048,7 @@ window.PDFS = {
  "faisal/ar/1-1-g2": "pdf/ar-1-1-g2.pdf",
  "faisal/ar/1-1-g2-key": "pdf/ar-1-1-g2-key.pdf",
  "faisal/ar/3-2-g2": "pdf/ar-3-2-g2.pdf",
- "faisal/ar/3-2-g2-key": "pdf/ar-3-2-g2-key.pdf"
+ "faisal/ar/3-2-g2-key": "pdf/ar-3-2-g2-key.pdf",
+ "nahla/isl/4-1-g2": "pdf/nahla-isl-4-1-g2.pdf",
+ "nahla/isl/4-1-g2-key": "pdf/nahla-isl-4-1-g2-key.pdf"
 };

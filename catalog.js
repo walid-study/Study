@@ -456,7 +456,7 @@ window.PLAN = {
               "id": "4-1",
               "name": "سجود السهو",
               "ready": true,
-              "groups": 1
+              "groups": 2
             }
           ]
         },
