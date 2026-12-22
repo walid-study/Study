@@ -826,7 +826,7 @@ window.PLAN = {
         { id: "5", name: "الوحدة 5: الصوت والسمع", lessons: [
           { id: "5-1", name: "كيف تصدر الأصوات؟", ready: true, groups: 1 }, { id: "5-2", name: "ما درجة الصوت؟", ready: true, groups: 2 }, { id: "5-3", name: "كيف تؤثر المسافة في كيفية سماعنا للأصوات؟", ready: true, groups: 1 },
           { id: "5-4", name: "أين ينتقل الصوت؟", ready: true, groups: 1 }, { id: "5-5", name: "لماذا لا نسمع الأصوات إلا إذا كان هناك وسط مادي؟", ready: true, groups: 1 }, { id: "5-6", name: "كيف ينتقل الصوت خلال المواد الصلبة والسوائل والغازات؟", ready: true, groups: 1 },
-          { id: "5-7", name: "كيف نحدد مصدر الصوت؟", ready: true, groups: 1 }, { id: "5-9", name: "كيف يمكن لبعض الأصوات أن تؤذي سمعي؟", ready: true, groups: 1 }, { id: "5-10", name: "ما الصدى؟", ready: true, groups: 1 } ] }
+          { id: "5-7", name: "كيف نحدد مصدر الصوت؟", ready: true, groups: 1 }, { id: "5-9", name: "كيف يمكن لبعض الأصوات أن تؤذي سمعي؟", ready: true, groups: 1 }, { id: "5-10", name: "ما الصدى؟", ready: true, groups: 2 } ] }
       ]
     },
     eng: {
