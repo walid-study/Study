@@ -116,4 +116,4 @@ module.exports = { pri: 5, make: E => [
   L("7a", E.fill("grammar", "c2", O, "Correct the underlined word.", "This is Amal's doll, it's (<u>his</u>).", ["hers"])),
   L("7a", E.fill("grammar", "c2", O, "Correct the underlined word.", "We have a big house. The house is (<u>theirs</u>).", ["ours"])),
   L("7d", E.wr("writing", "c5", O, "Write a paragraph of five sentences about how to make a coin saver. Helping questions: What do you need? What do you do first? What do you do finally?", "", "You need an empty can, glue, paper and stickers. First, clean the empty can well. Then, cover it with coloured paper using glue. Next, cut a small hole in the lid for the coins. Finally, decorate it with stickers and put it in your room."))
-] };
+].map(q => q.src === O ? Object.assign(q, { unv: "The Omar Bin Al-Khattab sheet (4725) has no answer key; the answer was derived from the book rules. Ask the teacher." }) : q) };

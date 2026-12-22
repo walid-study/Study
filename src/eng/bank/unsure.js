@@ -1,0 +1,16 @@
+// الأسئلة التي كانت مستبعدة لأن إجابتها غير مؤكدة: أُعيدت بطلب وليد (2026-12-22) بأفضل إجابة وعلامة «غير مؤكدة» (تظهر لوحة الأهل ومفتاح الطباعة فقط)
+const L = (l, q) => Object.assign({ l }, q);
+const C = "Choose the correct answer.";
+module.exports = { pri: 5, make: E => { const U = E.U;
+  const F = "Al-Furqan 2025-2026 (midterm enrichment worksheets)", S18 = "Mid of Semester 2 revision 2025-2026 (Afedni 2018)", EZ = "EZ English booklet (Afedni 4498)";
+  return [
+  L("5a", U("None of the 4 options is correct (the natural word is \"waves\"). Best fit: \"nods\". Another school's version has \"hugs\". Ask the teacher.", E.ch("vocab", "c1", F, "Choose the correct word.", "My father always ______ to me before I go to school.", ["bows", "nods", "points", "shakes"], 1, "No perfect option; nods is the closest."))),
+  L("5c", U("must / have to are both possible here; the sheet has no key. We chose \"have to\" (external duty: finish homework before going out). Ask the teacher.", E.ch("grammar", "c3", S18, C, "I ______ finish my homework before going out.", ["must", "can", "have to", "may"], 2))),
+  L("5d", U("Can / Could both work for asking permission politely; no key. We chose \"Could\" (more polite, like the book). Ask the teacher.", E.ch("grammar", "c3", S18, C, "______ I borrow your pen, please?", ["Can", "Will", "Must", "Could"], 3))),
+  L("5d", U("could / will are both possible; no key. We chose \"could\" (a possibility, not a sure fact). Ask the teacher.", E.ch("grammar", "c4", S18, C, "I think he ______ arrive late today. The traffic is heavy.", ["can", "will", "could", "need"], 2))),
+  L("6d", U("roast / bake are both possible for chicken; no key. We chose \"roast\" (meat and poultry are roasted). Ask the teacher.", E.ch("vocab", "c3", S18, C, "The chef decided to ______ the chicken wings.", ["roast", "melt", "mix", "bake"], 0))),
+  L("5c", U("No key in the booklet. The sentence is broken for \"don't have\" (you can't say \"don't have to forget\"), so the answer is \"mustn't\". Ask the teacher.", E.ch("grammar", "c3", EZ, "Choose the correct answer (must / have to / need).", "You ______ to forget to close the window before you leave.", ["mustn't", "don't have"], 0))),
+  L("5c", U("No key and the sentence is incomplete (no \"to be\" after the choice). Best answer by meaning: \"don't need\". Ask the teacher.", E.ch("grammar", "c3", EZ, "Choose the correct answer (must / have to / need).", "They ______ in a hurry, because they have got more than enough time.", ["don't need", "have to", "has to", "need to"], 0))),
+  L("5b", U("No key. The options have no plural, so the closest is \"advertising\" (uncountable). Ask the teacher.", E.ch("vocab", "c1", EZ, "Choose the correct answer.", "This magazine is full of ______ for summer holidays abroad.", ["advertisement", "advertisers", "advertise", "advertising"], 3))),
+  L("6a", U("Booklet item says \"Charles Dickens wrote Gulliver's Travels\" which is factually wrong (it was Jonathan Swift). The tense answer is \"wrote\". Ask the teacher whether to keep it.", E.fill("grammar", "c3", EZ, "Correct the verbs in brackets (passive or active).", "Charles Dickens ______ (write) Gulliver's Travels a long time ago.", "wrote")))
+  ] } };
