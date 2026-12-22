@@ -84,6 +84,25 @@ window.PLAN = {
     }
   },
   nahla: {
+    eng: {
+      lang: "en",
+      exam: "نطاق اختبار منتصف الفصل الدراسي الثاني (مؤقت: حسب مواصفات العام الماضي، ويُحدَّث عند صدور مواصفات هذا العام): Module 6 و Module 7. الاستماع والمحادثة الشفهية والدروس الإثرائية خارج المنصة.",
+      units: [
+        { id: "6", name: "Module 6: What's it like?", lessons: [
+          { id: "6a", name: "Free-time activities and Top Stars", ready: true, groups: 3 },
+          { id: "6b", name: "Our world: amazing records", ready: true, groups: 2 },
+          { id: "6c", name: "Let's talk: comparing smartphones", ready: true, groups: 1 },
+          { id: "6d", name: "Project: writing about a country", ready: true, groups: 1 },
+          { id: "6e", name: "Reading Time: Safety first!", ready: true, groups: 1 } ] },
+        { id: "7", name: "Module 7: Did you know?", lessons: [
+          { id: "7a", name: "Quiz and Top Stars: weather, time and inventors", ready: true, groups: 3 },
+          { id: "7b", name: "Our world: exploring London", ready: true, groups: 2 },
+          { id: "7c", name: "Let's talk: jobs and creative people", ready: true, groups: 1 },
+          { id: "7d", name: "Project: writing a film review", ready: true, groups: 1 } ] },
+        { id: "x", name: "تدريب للاختبار (قراءة خارجية وأسئلة عامة)", pill: "ملخص تدريب الاختبار", lessons: [
+          { id: "ex", name: "Unseen reading and general questions", ready: true, groups: 1 } ] }
+      ]
+    },
     math: {
       subj: "رياضيات الصف السادس",
       exam: "نطاق اختبار منتصف الفصل الدراسي الثاني (مؤقت: حسب مواصفات العام الماضي، ويُحدَّث عند صدور مواصفات هذا العام). الدروس 5-5 و5-10 و6-7 و6-10 خارج النطاق حالياً بانتظار الخطة الجديدة.",
@@ -100,6 +119,27 @@ window.PLAN = {
     }
   },
   atiya: {
+    eng: {
+      lang: "en",
+      exam: "نطاق اختبار منتصف الفصل الدراسي الثاني (مؤقت: حسب مواصفات العام الماضي، ويُحدَّث عند صدور مواصفات هذا العام): Module 6 و Module 7. الاستماع والمحادثة الشفهية والدروس الإثرائية خارج المنصة.",
+      units: [
+        { id: "6", name: "Module 6: Places", lessons: [
+          { id: "6a", name: "Places and was / were", ready: true, groups: 4 },
+          { id: "6b", name: "Our world: timeless cities", ready: true, groups: 1 },
+          { id: "6c", name: "Let's talk: the weather", ready: true, groups: 1 },
+          { id: "6d", name: "Project: my town then and now", ready: true, groups: 1 },
+          { id: "6e", name: "Story: The Time Capsule", ready: true, groups: 1 },
+          { id: "6f", name: "Phonics: or and o sounds", ready: true, groups: 1 } ] },
+        { id: "7", name: "Module 7: Make a difference", lessons: [
+          { id: "7a", name: "Whose is it? Possessives and object pronouns", ready: true, groups: 3 },
+          { id: "7b", name: "Our world: protect the oceans", ready: true, groups: 2 },
+          { id: "7c", name: "Let's talk: Is there anything...?", ready: true, groups: 1 },
+          { id: "7d", name: "Project: how to make a bookmark", ready: true, groups: 1 },
+          { id: "7e", name: "Phonics: air sounds and -ed endings", ready: true, groups: 1 } ] },
+        { id: "x", name: "تدريب للاختبار (قراءة خارجية وأسئلة عامة)", pill: "ملخص تدريب الاختبار", lessons: [
+          { id: "ex", name: "Unseen reading and general questions", ready: true, groups: 1 } ] }
+      ]
+    },
     math: {
       subj: "رياضيات الصف الرابع",
       exam: "نطاق اختبار منتصف الفصل الدراسي الثاني (مؤقت: حسب مواصفات العام الماضي، ويُحدَّث عند صدور مواصفات هذا العام). الدروس 6-3 و7-2 و8-6 خارج النطاق حالياً بانتظار الخطة الجديدة، والوحدة 9 مضافة مؤقتاً.",
@@ -137,6 +177,85 @@ window.REFS = {
       { name: "تدريبات الخطاب", desc: "", path: "refs/math/ws-786.pdf" } ] },
     { cat: "الملازم والملخصات", items: [
       { name: "ملزمة الأوائل في الرياضيات", desc: "منتصف الفصل الثاني", path: "refs/math/sum-463-awael.pdf" } ] } ],
+  "nahla/eng": [
+    { cat: "الكتاب", items: [
+      { name: "كتاب الطالب: Module 6 و Module 7", desc: "الصفحات 67 إلى 90. نسخة مصغّرة من الكتاب", path: "refs/eng-nahla/sb-m6-m7.pdf" },
+      { name: "كتاب الأنشطة (Workbook): Module 6 و Module 7", desc: "نسخة مصغّرة", path: "refs/eng-nahla/wb-m6-m7.pdf" },
+      { name: "مرجع القواعد (Grammar Reference)", desc: "نسخة مصغّرة", path: "refs/eng-nahla/grammar-ref.pdf" },
+      { name: "حل كتاب الأنشطة (1)", desc: "ناقص: الصفحات 59 إلى 73 فقط", path: "refs/eng-nahla/1936-1.pdf" },
+      { name: "حل كتاب الأنشطة (2)", desc: "", path: "refs/eng-nahla/1936-2.pdf" },
+      { name: "حل كتاب الأنشطة (3)", desc: "", path: "refs/eng-nahla/1936-3.pdf" },
+      { name: "حل كتاب الأنشطة (4)", desc: "", path: "refs/eng-nahla/1936-4.pdf" },
+      { name: "حل كتاب الأنشطة (5)", desc: "", path: "refs/eng-nahla/1936-5.pdf" } ] },
+    { cat: "الخطة والمواصفات (للعام الماضي، مرجع مؤقت)", items: [
+      { name: "مواصفات اختبار منتصف الفصل الثاني 2025-2026", desc: "Module 6 و 7، 30 درجة. تُستعمل مؤقتاً", path: "refs/eng-nahla/629.pdf" },
+      { name: "الخطة الفصلية للإنجليزي، الفصل الثاني 2025-2026", desc: "من العام الماضي", path: "refs/eng-nahla/5477.pdf" } ] },
+    { cat: "أوراق المدارس والاختبارات", items: [
+      { name: "تدريبات الفرقان (1)", desc: "إثراء ودعم", path: "refs/eng-nahla/1076-1.pdf" },
+      { name: "تدريبات الفرقان (2)", desc: "النسخة المحلولة", path: "refs/eng-nahla/1076-2.pdf" },
+      { name: "أوراق مسيعيد (1)", desc: "تدريبات علاجية", path: "refs/eng-nahla/4636-1.pdf" },
+      { name: "أوراق مسيعيد (2)", desc: "النسخة المحلولة", path: "refs/eng-nahla/4636-2.pdf" },
+      { name: "أوراق الأندلس Module 6 المحلولة", desc: "", path: "refs/eng-nahla/4676-2.pdf" },
+      { name: "اختبار الأندلس Module 7", desc: "", path: "refs/eng-nahla/4676-3.pdf" },
+      { name: "اختبار الأندلس Module 7 المحلول", desc: "", path: "refs/eng-nahla/4676-4.pdf" },
+      { name: "أوراق إثرائية (1)", desc: "", path: "refs/eng-nahla/1069-1.pdf" },
+      { name: "أوراق إثرائية (2)", desc: "", path: "refs/eng-nahla/1069-2.pdf" },
+      { name: "أوراق تدريبية Module 6 و 7 (1)", desc: "", path: "refs/eng-nahla/1072-1.pdf" },
+      { name: "أوراق تدريبية Module 6 و 7 (2)", desc: "", path: "refs/eng-nahla/1072-2.pdf" },
+      { name: "إثراء ودعم (1)", desc: "", path: "refs/eng-nahla/359-1.pdf" },
+      { name: "إثراء ودعم (2)", desc: "", path: "refs/eng-nahla/359-2.pdf" },
+      { name: "أوراق عمل Module 6", desc: "", path: "refs/eng-nahla/5033.pdf" },
+      { name: "أوراق عمل Module 7 (1)", desc: "", path: "refs/eng-nahla/5034-1.pdf" },
+      { name: "أوراق عمل Module 7 (2)", desc: "", path: "refs/eng-nahla/5034-2.pdf" } ] },
+    { cat: "الملخصات والملازم", items: [
+      { name: "ملخص Module 6 و 7", desc: "", path: "refs/eng-nahla/2110.pdf" },
+      { name: "ملخص Module 6", desc: "", path: "refs/eng-nahla/4869.pdf" },
+      { name: "ملزمة اللغة الإنجليزية للسادس", desc: "من عام 2021/2022", path: "refs/eng-nahla/360.pdf" },
+      { name: "مواضيع الكتابة (1)", desc: "", path: "refs/eng-nahla/1074-1.pdf" },
+      { name: "مواضيع الكتابة (2)", desc: "", path: "refs/eng-nahla/1074-3.pdf" },
+      { name: "مواضيع الكتابة (3)", desc: "", path: "refs/eng-nahla/1074-4.pdf" } ] }
+  ],
+  "atiya/eng": [
+    { cat: "الكتاب", items: [
+      { name: "كتاب الطالب: Module 6 و Module 7", desc: "الصفحات 67 إلى 90. نسخة مصغّرة من الكتاب", path: "refs/eng-atiya/sb-m6-m7.pdf" },
+      { name: "كتاب الأنشطة (Workbook): Module 6 و Module 7", desc: "نسخة مصغّرة", path: "refs/eng-atiya/wb-m6-m7.pdf" },
+      { name: "مرجع القواعد (Grammar Reference)", desc: "نسخة مصغّرة", path: "refs/eng-atiya/grammar-ref.pdf" },
+      { name: "حل كتاب الأنشطة", desc: "", path: "refs/eng-atiya/498.pdf" } ] },
+    { cat: "الخطة والمواصفات (للعام الماضي، مرجع مؤقت)", items: [
+      { name: "مواصفات اختبار منتصف الفصل الثاني 2025-2026", desc: "Module 6 و 7، 30 درجة، فيها سؤال Phonics. تُستعمل مؤقتاً", path: "refs/eng-atiya/629.pdf" },
+      { name: "الخطة الفصلية للإنجليزي، الفصل الثاني 2025-2026", desc: "من العام الماضي", path: "refs/eng-atiya/1282.pdf" } ] },
+    { cat: "أوراق المدارس والاختبارات", items: [
+      { name: "تدريبات الفرقان (1)", desc: "إثراء ودعم", path: "refs/eng-atiya/2022-1.pdf" },
+      { name: "تدريبات الفرقان (2)", desc: "النسخة المحلولة", path: "refs/eng-atiya/2022-2.pdf" },
+      { name: "أوراق مسيعيد (1)", desc: "تدريبات علاجية", path: "refs/eng-atiya/4618-1.pdf" },
+      { name: "أوراق مسيعيد (2)", desc: "النسخة المحلولة", path: "refs/eng-atiya/4618-2.pdf" },
+      { name: "أوراق الأندلس Module 6 (1)", desc: "", path: "refs/eng-atiya/4662-1.pdf" },
+      { name: "أوراق الأندلس Module 6 المحلولة", desc: "", path: "refs/eng-atiya/4662-2.pdf" },
+      { name: "اختبار الأندلس Module 7", desc: "", path: "refs/eng-atiya/4662-3.pdf" },
+      { name: "اختبار الأندلس Module 7 المحلول", desc: "", path: "refs/eng-atiya/4662-4.pdf" },
+      { name: "أوراق عمل إثرائية (1)", desc: "", path: "refs/eng-atiya/380-1.pdf" },
+      { name: "أوراق عمل إثرائية المحلولة (2)", desc: "", path: "refs/eng-atiya/380-2.pdf" },
+      { name: "إثرائي Module 7 (عمر بن الخطاب)", desc: "بلا إجابات", path: "refs/eng-atiya/4725.pdf" },
+      { name: "تدريب Module 6 (الوكير) (1)", desc: "", path: "refs/eng-atiya/4726-1.pdf" },
+      { name: "تدريب Module 6 (الوكير) (2)", desc: "النسخة المحلولة", path: "refs/eng-atiya/4726-2.pdf" },
+      { name: "أوراق عمل 2023-2024 (1)", desc: "", path: "refs/eng-atiya/4727-1.pdf" },
+      { name: "أوراق عمل 2023-2024 (2)", desc: "النسخة المحلولة", path: "refs/eng-atiya/4727-2.pdf" },
+      { name: "ملخص واختبارات Module 6 و 7 (أحمد رجب)", desc: "", path: "refs/eng-atiya/61-1.pdf" },
+      { name: "اختبار 1 (سلسلة اختبارات منتصف الفصل الثاني)", desc: "", path: "refs/eng-atiya/762-test-1.pdf" },
+      { name: "اختبار 1: الإجابة", desc: "", path: "refs/eng-atiya/762-ans-1.pdf" },
+      { name: "اختبار 2", desc: "صور ممسوحة", path: "refs/eng-atiya/762-test-2.pdf" },
+      { name: "اختبار 2: الإجابة", desc: "صور ممسوحة", path: "refs/eng-atiya/762-ans-2.pdf" },
+      { name: "اختبار 3", desc: "صور ممسوحة", path: "refs/eng-atiya/762-test-3.pdf" },
+      { name: "اختبار 3: الإجابة", desc: "صور ممسوحة", path: "refs/eng-atiya/762-ans-3.pdf" },
+      { name: "اختبار 4", desc: "صور ممسوحة", path: "refs/eng-atiya/762-test-4.pdf" },
+      { name: "اختبار 4: الإجابة", desc: "صور ممسوحة", path: "refs/eng-atiya/762-ans-4.pdf" } ] },
+    { cat: "الملخصات والملازم", items: [
+      { name: "ملخص Module 6 و 7", desc: "", path: "refs/eng-atiya/1934.pdf" },
+      { name: "ملزمة Module 7", desc: "صور ممسوحة", path: "refs/eng-atiya/405.pdf" },
+      { name: "مواضيع الكتابة (1)", desc: "", path: "refs/eng-atiya/391-1.pdf" },
+      { name: "مواضيع الكتابة (2)", desc: "صورة", path: "refs/eng-atiya/391-2.jpg" },
+      { name: "مواضيع الكتابة (3)", desc: "", path: "refs/eng-atiya/391-3.pdf" } ] }
+  ],
   "nahla/math": [
   {
     "cat": "الكتاب",

@@ -37,7 +37,7 @@ function question(Q, i, key) {
   return h + "</div>";
 }
 const page = (L, g, key) => EN
-  ? `<!DOCTYPE html><html lang="en" dir="ltr"><meta charset="utf-8"><style>${css}</style><body><div class="hd"><h1>${key ? "Answer key: " : ""}${L.title}</h1><h2>Grade 8 English · Group ${g.n} (${g.qs.length} questions)</h2>${key ? "" : '<div class="who"><span>Name: ....................................</span><span>Date: ..................</span><span>Mark: ........</span></div>'}</div>${g.qs.map((Q, i) => question(Q, i + 1, key)).join("")}</body></html>`
+  ? `<!DOCTYPE html><html lang="en" dir="ltr"><meta charset="utf-8"><style>${css}</style><body><div class="hd"><h1>${key ? "Answer key: " : ""}${L.title}</h1><h2>Grade ${({faisal:8,nahla:6,atiya:4})[kid]} English · Group ${g.n} (${g.qs.length} questions)</h2>${key ? "" : '<div class="who"><span>Name: ....................................</span><span>Date: ..................</span><span>Mark: ........</span></div>'}</div>${g.qs.map((Q, i) => question(Q, i + 1, key)).join("")}</body></html>`
   : `<!DOCTYPE html><html lang="ar" dir="rtl"><meta charset="utf-8"><style>${css}</style><body><div class="hd"><h1>${key ? "مفتاح الإجابات: " : ""}الدرس <span dir="ltr">${L.id}</span>: ${L.title}</h1><h2>${plan.subj || "علوم الصف الثامن"} · المجموعة ${g.n} (${g.qs.length} سؤالاً)</h2>${key ? "" : '<div class="who"><span>الاسم: ....................................</span><span>التاريخ: ..................</span><span>الدرجة: ........</span></div>'}</div>${g.qs.map((Q, i) => question(Q, i + 1, key)).join("")}</body></html>`;
 (async () => {
   const b = await chromium.launch({ executablePath: "/usr/bin/google-chrome", args: ["--no-sandbox", "--allow-file-access-from-files"] });
