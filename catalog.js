@@ -175,7 +175,7 @@ window.PLAN = {
               "id": "4-2",
               "name": "صلاة التطوع",
               "ready": true,
-              "groups": 1
+              "groups": 2
             }
           ]
         },
@@ -607,7 +607,7 @@ window.PLAN = {
               "id": "2-1",
               "name": "القراءة: قصيدة «أشواق إلى الكعبة»",
               "ready": true,
-              "groups": 1
+              "groups": 2
             },
             {
               "id": "2-2",
@@ -643,7 +643,7 @@ window.PLAN = {
               "id": "4-1",
               "name": "القراءة: «وله أعمل»",
               "ready": true,
-              "groups": 1
+              "groups": 2
             },
             {
               "id": "4-2",
