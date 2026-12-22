@@ -169,7 +169,7 @@ window.PLAN = {
               "id": "4-1",
               "name": "صلاة الجمعة",
               "ready": true,
-              "groups": 1
+              "groups": 2
             },
             {
               "id": "4-2",
