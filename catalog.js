@@ -119,6 +119,16 @@ window.PLAN = {
     }
   },
   atiya: {
+    sci: {
+      subj: "علوم الصف الرابع",
+      exam: "نطاق اختبار منتصف الفصل الدراسي الثاني (مؤقت: حسب مواصفات العام الماضي، ويُحدَّث عند صدور مواصفات هذا العام). في الوحدة 5 ثلاثة دروس فقط حسب المواصفات؛ باقي دروس الوحدة 5 خارج النطاق حالياً بانتظار الخطة الجديدة.",
+      units: [
+        { id: "4", name: "الوحدة 4: الحرارة ودرجة الحرارة", lessons: [
+          { id: "4-1", name: "كيف نقيس درجة الحرارة؟", ready: true, groups: 2 }, { id: "4-2", name: "كيف يمكنني تقدير درجات الحرارة؟", ready: true, groups: 2 }, { id: "4-3", name: "كيف تتغير درجة حرارة الماء مع مرور الزمن؟", ready: true, groups: 1 }, { id: "4-4", name: "ما المواد الموصلة للحرارة وما المواد العازلة لها؟", ready: true, groups: 2 } ] },
+        { id: "5", name: "الوحدة 5: الصوت والسمع", lessons: [
+          { id: "5-1", name: "كيف تصدر الأصوات؟", ready: true, groups: 1 }, { id: "5-2", name: "ما درجة الصوت؟", ready: true, groups: 2 }, { id: "5-3", name: "كيف تؤثر المسافة في كيفية سماعنا للأصوات؟", ready: true, groups: 1 } ] }
+      ]
+    },
     eng: {
       lang: "en",
       exam: "نطاق اختبار منتصف الفصل الدراسي الثاني (مؤقت: حسب مواصفات العام الماضي، ويُحدَّث عند صدور مواصفات هذا العام): Module 6 و Module 7. الاستماع والمحادثة الشفهية والدروس الإثرائية خارج المنصة.",
@@ -418,6 +428,35 @@ window.REFS = {
     ]
   }
 ],
+  "atiya/sci": [
+    { cat: "الكتاب", items: [
+      { name: "كتاب العلوم للرابع، الفصل الثاني: الجزء الأول (الوحدة 4: الحرارة)", desc: "نسخة مصغّرة", path: "refs/science/g4-book-1.pdf" },
+      { name: "كتاب العلوم للرابع، الفصل الثاني: الجزء الثاني (الوحدة 5: الصوت والسمع)", desc: "نسخة مصغّرة، الصفحات 1 إلى 139", path: "refs/science/g4-book-2.pdf" } ] },
+    { cat: "الخطة والمواصفات (للعام الماضي، مرجع مؤقت)", items: [
+      { name: "مواصفات اختبار منتصف الفصل الثاني (العلوم للرابع)", desc: "الوحدتان 4 و5، 30 درجة، من العام الماضي", path: "refs/science/g4-specs-5524.pdf" },
+      { name: "الخطة الفصلية للعلوم، الفصل الثاني", desc: "من العام الماضي", path: "refs/science/g4-plan-4513.pdf" } ] },
+    { cat: "أوراق المدارس والاختبارات", items: [
+      { name: "إثراء ودعم الفرقان", desc: "من مدرسة عطية (نسخة فارغة)", path: "refs/science/g4-ws-424-furqan-1.pdf" },
+      { name: "إثراء ودعم الفرقان بالإجابات", desc: "", path: "refs/science/g4-ws-424-furqan-2.pdf" },
+      { name: "تدريبات مسيعيد (1)", desc: "", path: "refs/science/g4-ws-4621-mesaieed-1.pdf" },
+      { name: "تدريبات مسيعيد (2) بالإجابات", desc: "", path: "refs/science/g4-ws-4621-mesaieed-2.pdf" },
+      { name: "اختبارات الأندلس (1)", desc: "", path: "refs/science/g4-ws-4665-andalus-1.pdf" },
+      { name: "اختبارات الأندلس (2)", desc: "", path: "refs/science/g4-ws-4665-andalus-2.pdf" },
+      { name: "اختبارات الأندلس (3)", desc: "", path: "refs/science/g4-ws-4665-andalus-3.pdf" },
+      { name: "اختبارات الأندلس (4)", desc: "", path: "refs/science/g4-ws-4665-andalus-4.pdf" },
+      { name: "أوراق عمل وحدة الحرارة (أمامة) (1)", desc: "", path: "refs/science/g4-ws-4954-omama-1.pdf" },
+      { name: "أوراق عمل وحدة الحرارة (أمامة) (2)", desc: "", path: "refs/science/g4-ws-4954-omama-2.pdf" },
+      { name: "أوراق عمل الصوت والسمع (أمامة)", desc: "استخدمت منها أسئلة الدروس الثلاثة فقط", path: "refs/science/g4-ws-5048-omama.pdf" },
+      { name: "بنك أسئلة الصوت والسمع (الوفاء)", desc: "", path: "refs/science/g4-ws-4955-wafa.pdf" },
+      { name: "أوراق الأندلس للبنين (1)", desc: "", path: "refs/science/g4-ws-5571-andalus-boys-1.pdf" },
+      { name: "أوراق الأندلس للبنين (2)", desc: "", path: "refs/science/g4-ws-5571-andalus-boys-2.pdf" },
+      { name: "تدريبات إثرائية مع الحل", desc: "", path: "refs/science/g4-ws-5568-1.pdf" } ] },
+    { cat: "الملازم والملخصات", items: [
+      { name: "ملخص وأوراق عمل الحرارة (أمامة)", desc: "", path: "refs/science/g4-sum-1236.pdf" },
+      { name: "ملخص وحدة الصوت والسمع", desc: "", path: "refs/science/g4-sum-1237.pdf" },
+      { name: "ملخص وحدة الحرارة ودرجة الحرارة", desc: "", path: "refs/science/g4-sum-1238.pdf" },
+      { name: "ملخص انتقال الصوت", desc: "", path: "refs/science/g4-sum-4833.pdf" } ] }
+  ],
   "atiya/math": [
   {
     "cat": "الكتاب",
