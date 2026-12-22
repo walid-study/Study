@@ -255,7 +255,7 @@ window.PLAN = {
           { id: "5-2", name: "ما أنواع المواد الغذائية؟", ready: true, groups: 2 },
           { id: "5-3", name: "ما العلاقة بين الصحة والتغذية؟", ready: true, groups: 2 },
           { id: "5-4", name: "ما أهمية الألياف والماء في النظام الغذائي للإنسان؟", ready: true, groups: 2 },
-          { id: "5-5", name: "ما تركيب ووظائف أجزاء الجهاز الهضمي؟", ready: true, groups: 2 },
+          { id: "5-5", name: "ما تركيب ووظائف أجزاء الجهاز الهضمي؟", ready: true, groups: 3 },
           { id: "5-6", name: "كيف يحدث الامتصاص؟", ready: true, groups: 2 },
           { id: "5-7", name: "ما أهمية وجود الإنزيمات في الجهاز الهضمي؟", ready: true, groups: 2 } ] },
         { id: "6", name: "الوحدة 6: الجهاز التنفسي", lessons: [
