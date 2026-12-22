@@ -1,10 +1,10 @@
 // يبني ملفات PDF: ملخص كل درس، وملخص كل وحدة، وملخص النطاق كله، ونسخ طباعة المجموعات (مع مفتاح الإجابات)
-// الاستعمال: (python3 -m http.server 8772 &) ثم: node tools/mkpdf.js [sci|eng]   (يحدّث pdf/ ويدمج روابط المادة في pdfs.js)
+// الاستعمال: (python3 -m http.server 8772 &) ثم: node tools/mkpdf.js [sci|eng|math] [faisal|nahla|atiya]   (يحدّث pdf/ ويدمج روابط المادة في pdfs.js)
 const fs = require("fs"), path = require("path"), vm = require("vm");
 const { chromium } = require("/opt/node-tools/node_modules/playwright");
 const root = path.join(__dirname, ".."), out = path.join(root, "pdf"); fs.mkdirSync(out, { recursive: true });
 const sandbox = { window: {} }; vm.createContext(sandbox); vm.runInContext(fs.readFileSync(path.join(root, "catalog.js"), "utf8"), sandbox);
-const W = sandbox.window, kid = "faisal", sid = process.argv[2] || "sci", plan = W.PLAN[kid][sid], EN = plan.lang === "en";
+const W = sandbox.window, sid = process.argv[2] || "sci", kid = process.argv[3] || "faisal", P = kid === "faisal" ? sid : `${kid}-${sid}`, plan = W.PLAN[kid][sid], EN = plan.lang === "en";
 const lessons = plan.units.flatMap(u => u.lessons.filter(l => l.ready).map(l => ({ unit: u, ...l })));
 const AR = EN ? ["A", "B", "C", "D", "E", "F", "G", "H"] : ["أ", "ب", "ج", "د", "هـ", "و", "ز", "ح"];
 const css = `@page{size:A4;margin:14mm 12mm}body{font-family:Tajawal,"Noto Naskh Arabic","Noto Sans Arabic",sans-serif;direction:${EN ? "ltr" : "rtl"};font-size:13.5pt;line-height:1.7;color:#111}
@@ -48,9 +48,9 @@ const page = (L, g, key) => EN
     const sb = { window: {} }; vm.createContext(sb); vm.runInContext(fs.readFileSync(path.join(root, "lessons", `${kid}-${sid}-${l.id}.js`), "utf8"), sb);
     const raw = sb.window.LESSONS[`${kid}/${sid}/${l.id}`];
     for (const g of raw.GROUPS) for (const key of [0, 1]) {
-      const f = path.join(out, `${sid}-${l.id}-g${g.n}${key ? "-key" : ""}.html`); fs.writeFileSync(f, page(raw.L, g, key));
+      const f = path.join(out, `${P}-${l.id}-g${g.n}${key ? "-key" : ""}.html`); fs.writeFileSync(f, page(raw.L, g, key));
       await p.goto("file://" + f); await p.waitForTimeout(500);
-      const pf = `${sid}-${l.id}-g${g.n}${key ? "-key" : ""}.pdf`;
+      const pf = `${P}-${l.id}-g${g.n}${key ? "-key" : ""}.pdf`;
       await p.pdf({ path: path.join(out, pf), format: "A4", printBackground: true, margin: { top: "12mm", bottom: "12mm", left: "10mm", right: "10mm" }, displayHeaderFooter: true, headerTemplate: "<span></span>", footerTemplate: '<div style="font-size:9px;width:100%;text-align:center"><span class="pageNumber"></span> / <span class="totalPages"></span></div>' });
       fs.unlinkSync(f); keys[`${kid}/${sid}/${l.id}-g${g.n}${key ? "-key" : ""}`] = "pdf/" + pf;
     }
@@ -60,16 +60,16 @@ const page = (L, g, key) => EN
   await p.emulateMedia({ media: "print", colorScheme: "light" });
   for (const l of lessons) {
     await p.evaluate(h => location.hash = h, `#${sid}-${l.id}-sum`); await p.waitForTimeout(800);
-    await p.pdf({ ...opt, path: path.join(out, `${sid}-${l.id}.pdf`) }); keys[`${kid}/${sid}/${l.id}`] = `pdf/${sid}-${l.id}.pdf`;
+    await p.pdf({ ...opt, path: path.join(out, `${P}-${l.id}.pdf`) }); keys[`${kid}/${sid}/${l.id}`] = `pdf/${P}-${l.id}.pdf`;
   }
   await p.evaluate(h => location.hash = h, `#${sid}-sum`); await p.waitForTimeout(800);
   for (const u of plan.units) {
     if (!u.lessons.some(l => l.ready)) continue;
     await p.evaluate(id => document.querySelector(`[data-l="u${id}"]`).click(), u.id); await p.waitForTimeout(900);
-    await p.pdf({ ...opt, path: path.join(out, `${sid}-u${u.id}.pdf`) }); keys[`${kid}/${sid}/u${u.id}`] = `pdf/${sid}-u${u.id}.pdf`;
+    await p.pdf({ ...opt, path: path.join(out, `${P}-u${u.id}.pdf`) }); keys[`${kid}/${sid}/u${u.id}`] = `pdf/${P}-u${u.id}.pdf`;
   }
   await p.evaluate(() => document.querySelector('[data-l="exam"]').click()); await p.waitForTimeout(1200);
-  await p.pdf({ ...opt, path: path.join(out, `${sid}-exam.pdf`) }); keys[`${kid}/${sid}/exam`] = `pdf/${sid}-exam.pdf`;
+  await p.pdf({ ...opt, path: path.join(out, `${P}-exam.pdf`) }); keys[`${kid}/${sid}/exam`] = `pdf/${P}-exam.pdf`;
   await b.close();
   const sb2 = { window: {} }; vm.createContext(sb2); try { vm.runInContext(fs.readFileSync(path.join(root, "pdfs.js"), "utf8"), sb2) } catch (e) {}
   const all = Object.assign({}, sb2.window.PDFS || {}); Object.keys(all).forEach(k => { if (k.startsWith(`${kid}/${sid}/`)) delete all[k] }); Object.assign(all, keys);

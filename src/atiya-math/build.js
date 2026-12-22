@@ -1,0 +1,19 @@
+// الاستعمال: node src/build.js [رقم الدرس ...]  → يكتب lessons/atiya-math-<id>.js
+process.env.MATHSIG = "1";
+const fs = require("fs"), path = require("path");
+const { Q, compose, validate } = require("../lib");
+const TYM = { term: "أجب بالقيمة أو المعادلة", fill: "أكمل", essay: "حلّ / وضّح / برّر" };
+const root = path.join(__dirname, "..", ".."), dsl = require("../dsl"), banks = fs.readdirSync(path.join(__dirname, "bank")).filter(f => /\.(js|txt)$/.test(f)).map(f => f.endsWith(".js") ? require("./bank/" + f) : dsl.load(path.join(__dirname, "bank", f), { pri: 5, src: f }));
+const want = process.argv.slice(2), files = fs.readdirSync(path.join(__dirname, "lessons")).filter(f => f.endsWith(".js"));
+let bad = 0;
+for (const f of files) {
+  const lid = f.replace(".js", ""); if (want.length && !want.includes(lid)) continue;
+  const Ls = require("./lessons/" + f);
+  const src = []; banks.forEach(b => b.make(Q).forEach(q => { const ls = Array.isArray(q.l) ? q.l : [q.l]; if (ls.includes(lid)) src.push(Object.assign({}, q, { pri: b.pri, l: lid })) }));
+  const { groups, nSrc, nDrill, unused } = compose(lid, src, Ls.drills(Q), 25);
+  const errs = validate(lid, groups, Ls.concepts); if (errs.length) { console.error(errs.join("\n")); bad++ }
+  const raw = { L: { id: lid, title: Ls.title, unit: Ls.unit, pages: Ls.pages }, TY: TYM, CON: Ls.concepts, CARDS: Ls.cards, GROUPS: groups, SUM: Ls.summary };
+  fs.writeFileSync(path.join(root, "lessons", `atiya-math-${lid}.js`), `window.LESSONS = window.LESSONS || {};\nwindow.LESSONS["atiya/math/${lid}"] = ${JSON.stringify(raw)};\n`);
+  console.log(`${lid}: ${nSrc} من المصادر + ${nDrill} تدريب = ${groups.map(g => g.qs.length).join(" + ")} سؤال في ${groups.length} مجموعات${unused ? ` (تدريبات غير مستعملة: ${unused})` : ''}`);
+}
+process.exit(bad ? 1 : 0);
