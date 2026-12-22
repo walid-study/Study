@@ -1140,5 +1140,15 @@ window.PDFS = {
  "nahla/sci/4-3-g3": "pdf/nahla-sci-4-3-g3.pdf",
  "nahla/sci/4-3-g3-key": "pdf/nahla-sci-4-3-g3-key.pdf",
  "nahla/sci/4-5-g2": "pdf/nahla-sci-4-5-g2.pdf",
- "nahla/sci/4-5-g2-key": "pdf/nahla-sci-4-5-g2-key.pdf"
+ "nahla/sci/4-5-g2-key": "pdf/nahla-sci-4-5-g2-key.pdf",
+ "nahla/sci/5-1-g2": "pdf/nahla-sci-5-1-g2.pdf",
+ "nahla/sci/5-1-g2-key": "pdf/nahla-sci-5-1-g2-key.pdf",
+ "nahla/sci/5-2-g2": "pdf/nahla-sci-5-2-g2.pdf",
+ "nahla/sci/5-2-g2-key": "pdf/nahla-sci-5-2-g2-key.pdf",
+ "nahla/sci/5-3-g2": "pdf/nahla-sci-5-3-g2.pdf",
+ "nahla/sci/5-3-g2-key": "pdf/nahla-sci-5-3-g2-key.pdf",
+ "nahla/sci/5-4-g2": "pdf/nahla-sci-5-4-g2.pdf",
+ "nahla/sci/5-4-g2-key": "pdf/nahla-sci-5-4-g2-key.pdf",
+ "nahla/sci/5-5-g2": "pdf/nahla-sci-5-5-g2.pdf",
+ "nahla/sci/5-5-g2-key": "pdf/nahla-sci-5-5-g2-key.pdf"
 };
