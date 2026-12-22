@@ -1064,5 +1064,21 @@ window.PDFS = {
  "atiya/ar/3-1-g3": "pdf/atiya-ar-3-1-g3.pdf",
  "atiya/ar/3-1-g3-key": "pdf/atiya-ar-3-1-g3-key.pdf",
  "atiya/ar/3-2-g2": "pdf/atiya-ar-3-2-g2.pdf",
- "atiya/ar/3-2-g2-key": "pdf/atiya-ar-3-2-g2-key.pdf"
+ "atiya/ar/3-2-g2-key": "pdf/atiya-ar-3-2-g2-key.pdf",
+ "nahla/ar/1-1-g2": "pdf/nahla-ar-1-1-g2.pdf",
+ "nahla/ar/1-1-g2-key": "pdf/nahla-ar-1-1-g2-key.pdf",
+ "nahla/ar/1-2-g2": "pdf/nahla-ar-1-2-g2.pdf",
+ "nahla/ar/1-2-g2-key": "pdf/nahla-ar-1-2-g2-key.pdf",
+ "nahla/ar/2-2-g2": "pdf/nahla-ar-2-2-g2.pdf",
+ "nahla/ar/2-2-g2-key": "pdf/nahla-ar-2-2-g2-key.pdf",
+ "nahla/ar/2-3-g2": "pdf/nahla-ar-2-3-g2.pdf",
+ "nahla/ar/2-3-g2-key": "pdf/nahla-ar-2-3-g2-key.pdf",
+ "nahla/ar/3-1-g2": "pdf/nahla-ar-3-1-g2.pdf",
+ "nahla/ar/3-1-g2-key": "pdf/nahla-ar-3-1-g2-key.pdf",
+ "nahla/ar/3-1-g3": "pdf/nahla-ar-3-1-g3.pdf",
+ "nahla/ar/3-1-g3-key": "pdf/nahla-ar-3-1-g3-key.pdf",
+ "nahla/ar/3-2-g2": "pdf/nahla-ar-3-2-g2.pdf",
+ "nahla/ar/3-2-g2-key": "pdf/nahla-ar-3-2-g2-key.pdf",
+ "nahla/ar/5-2-g2": "pdf/nahla-ar-5-2-g2.pdf",
+ "nahla/ar/5-2-g2-key": "pdf/nahla-ar-5-2-g2-key.pdf"
 };
