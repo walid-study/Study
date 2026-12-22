@@ -1104,5 +1104,13 @@ window.PDFS = {
  "atiya/sci/5-10-g2": "pdf/atiya-sci-5-10-g2.pdf",
  "atiya/sci/5-10-g2-key": "pdf/atiya-sci-5-10-g2-key.pdf",
  "faisal/isl/4-1-g2": "pdf/isl-4-1-g2.pdf",
- "faisal/isl/4-1-g2-key": "pdf/isl-4-1-g2-key.pdf"
+ "faisal/isl/4-1-g2-key": "pdf/isl-4-1-g2-key.pdf",
+ "atiya/isl/1-2-g2": "pdf/atiya-isl-1-2-g2.pdf",
+ "atiya/isl/1-2-g2-key": "pdf/atiya-isl-1-2-g2-key.pdf",
+ "atiya/isl/2-1-g3": "pdf/atiya-isl-2-1-g3.pdf",
+ "atiya/isl/2-1-g3-key": "pdf/atiya-isl-2-1-g3-key.pdf",
+ "atiya/isl/4-1-g3": "pdf/atiya-isl-4-1-g3.pdf",
+ "atiya/isl/4-1-g3-key": "pdf/atiya-isl-4-1-g3-key.pdf",
+ "atiya/isl/6-1-g2": "pdf/atiya-isl-6-1-g2.pdf",
+ "atiya/isl/6-1-g2-key": "pdf/atiya-isl-6-1-g2-key.pdf"
 };
