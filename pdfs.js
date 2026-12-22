@@ -1158,5 +1158,9 @@ window.PDFS = {
  "faisal/math/5-9-g3": "pdf/math-5-9-g3.pdf",
  "faisal/math/5-9-g3-key": "pdf/math-5-9-g3-key.pdf",
  "nahla/sci/4-6-g3": "pdf/nahla-sci-4-6-g3.pdf",
- "nahla/sci/4-6-g3-key": "pdf/nahla-sci-4-6-g3-key.pdf"
+ "nahla/sci/4-6-g3-key": "pdf/nahla-sci-4-6-g3-key.pdf",
+ "atiya/sci/4-1-g3": "pdf/atiya-sci-4-1-g3.pdf",
+ "atiya/sci/4-1-g3-key": "pdf/atiya-sci-4-1-g3-key.pdf",
+ "atiya/sci/5-1-g2": "pdf/atiya-sci-5-1-g2.pdf",
+ "atiya/sci/5-1-g2-key": "pdf/atiya-sci-5-1-g2-key.pdf"
 };
