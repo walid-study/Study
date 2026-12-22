@@ -31,7 +31,7 @@ window.PLAN = {
               "id": "1-1",
               "name": "القراءة: قصيدة «نحن هنا»",
               "ready": true,
-              "groups": 2
+              "groups": 3
             },
             {
               "id": "1-2",
@@ -85,7 +85,7 @@ window.PLAN = {
               "id": "4-1",
               "name": "القراءة: قصة «السماء ملك الجميع»",
               "ready": true,
-              "groups": 1
+              "groups": 2
             },
             {
               "id": "4-2",
@@ -281,7 +281,7 @@ window.PLAN = {
       units: [
         { id: "5", name: "Module 5: Get the message across", lessons: [
           { id: "5a", name: "Culture matters", ready: true, groups: 7 },
-          { id: "5b", name: "Messages that made history", ready: true, groups: 3 },
+          { id: "5b", name: "Messages that made history", ready: true, groups: 4 },
           { id: "5c", name: "Notices and notes", ready: true, groups: 4 },
           { id: "5d", name: "On the phone", ready: true, groups: 5 },
           { id: "5e", name: "Making suggestions (email)", ready: true, groups: 2 } ] },
