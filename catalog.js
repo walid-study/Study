@@ -31,7 +31,7 @@ window.PLAN = {
               "id": "1-1",
               "name": "القراءة: قصيدة «نحن هنا»",
               "ready": true,
-              "groups": 1
+              "groups": 2
             },
             {
               "id": "1-2",
@@ -73,7 +73,7 @@ window.PLAN = {
               "id": "3-2",
               "name": "الكلمة والجملة (النحو): المفعول لأجله",
               "ready": true,
-              "groups": 1
+              "groups": 2
             }
           ]
         },

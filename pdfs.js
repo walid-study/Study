@@ -1044,5 +1044,9 @@ window.PDFS = {
  "faisal/math/5-9-g2": "pdf/math-5-9-g2.pdf",
  "faisal/math/5-9-g2-key": "pdf/math-5-9-g2-key.pdf",
  "atiya/ar/2-1-g2": "pdf/atiya-ar-2-1-g2.pdf",
- "atiya/ar/2-1-g2-key": "pdf/atiya-ar-2-1-g2-key.pdf"
+ "atiya/ar/2-1-g2-key": "pdf/atiya-ar-2-1-g2-key.pdf",
+ "faisal/ar/1-1-g2": "pdf/ar-1-1-g2.pdf",
+ "faisal/ar/1-1-g2-key": "pdf/ar-1-1-g2-key.pdf",
+ "faisal/ar/3-2-g2": "pdf/ar-3-2-g2.pdf",
+ "faisal/ar/3-2-g2-key": "pdf/ar-3-2-g2-key.pdf"
 };
