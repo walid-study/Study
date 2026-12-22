@@ -37,7 +37,7 @@ window.PLAN = {
               "id": "1-2",
               "name": "الكلمة والجملة (النحو): الأسماء الخمسة",
               "ready": true,
-              "groups": 2
+              "groups": 3
             }
           ]
         },
@@ -67,13 +67,13 @@ window.PLAN = {
               "id": "3-1",
               "name": "القراءة: وصايا لقمان لابنه",
               "ready": true,
-              "groups": 1
+              "groups": 2
             },
             {
               "id": "3-2",
               "name": "الكلمة والجملة (النحو): المفعول لأجله",
               "ready": true,
-              "groups": 2
+              "groups": 3
             }
           ]
         },
