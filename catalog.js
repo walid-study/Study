@@ -834,16 +834,16 @@ window.PLAN = {
       exam: "نطاق اختبار منتصف الفصل الدراسي الثاني (مؤقت: حسب مواصفات العام الماضي، ويُحدَّث عند صدور مواصفات هذا العام): Module 6 و Module 7. الاستماع والمحادثة الشفهية والدروس الإثرائية خارج المنصة.",
       units: [
         { id: "6", name: "Module 6: Places", lessons: [
-          { id: "6a", name: "Places and was / were", ready: true, groups: 4 },
-          { id: "6b", name: "Our world: timeless cities", ready: true, groups: 1 },
+          { id: "6a", name: "Places and was / were", ready: true, groups: 5 },
+          { id: "6b", name: "Our world: timeless cities", ready: true, groups: 2 },
           { id: "6c", name: "Let's talk: the weather", ready: true, groups: 1 },
           { id: "6d", name: "Project: my town then and now", ready: true, groups: 1 },
           { id: "6e", name: "Story: The Time Capsule", ready: true, groups: 1 },
           { id: "6f", name: "Phonics: or and o sounds", ready: true, groups: 1 } ] },
         { id: "7", name: "Module 7: Make a difference", lessons: [
-          { id: "7a", name: "Whose is it? Possessives and object pronouns", ready: true, groups: 4 },
-          { id: "7b", name: "Our world: protect the oceans", ready: true, groups: 2 },
-          { id: "7c", name: "Let's talk: Is there anything...?", ready: true, groups: 1 },
+          { id: "7a", name: "Whose is it? Possessives and object pronouns", ready: true, groups: 5 },
+          { id: "7b", name: "Our world: protect the oceans", ready: true, groups: 3 },
+          { id: "7c", name: "Let's talk: Is there anything...?", ready: true, groups: 2 },
           { id: "7d", name: "Project: how to make a bookmark", ready: true, groups: 1 },
           { id: "7e", name: "Phonics: air sounds and -ed endings", ready: true, groups: 1 } ] },
         { id: "x", name: "تدريب للاختبار (قراءة خارجية وأسئلة عامة)", pill: "ملخص تدريب الاختبار", lessons: [

@@ -1088,5 +1088,15 @@ window.PDFS = {
  "nahla/isl/6-1-g2": "pdf/nahla-isl-6-1-g2.pdf",
  "nahla/isl/6-1-g2-key": "pdf/nahla-isl-6-1-g2-key.pdf",
  "atiya/eng/7a-g4": "pdf/atiya-eng-7a-g4.pdf",
- "atiya/eng/7a-g4-key": "pdf/atiya-eng-7a-g4-key.pdf"
+ "atiya/eng/7a-g4-key": "pdf/atiya-eng-7a-g4-key.pdf",
+ "atiya/eng/6a-g5": "pdf/atiya-eng-6a-g5.pdf",
+ "atiya/eng/6a-g5-key": "pdf/atiya-eng-6a-g5-key.pdf",
+ "atiya/eng/6b-g2": "pdf/atiya-eng-6b-g2.pdf",
+ "atiya/eng/6b-g2-key": "pdf/atiya-eng-6b-g2-key.pdf",
+ "atiya/eng/7a-g5": "pdf/atiya-eng-7a-g5.pdf",
+ "atiya/eng/7a-g5-key": "pdf/atiya-eng-7a-g5-key.pdf",
+ "atiya/eng/7b-g3": "pdf/atiya-eng-7b-g3.pdf",
+ "atiya/eng/7b-g3-key": "pdf/atiya-eng-7b-g3-key.pdf",
+ "atiya/eng/7c-g2": "pdf/atiya-eng-7c-g2.pdf",
+ "atiya/eng/7c-g2-key": "pdf/atiya-eng-7c-g2-key.pdf"
 };
