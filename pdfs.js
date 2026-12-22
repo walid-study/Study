@@ -1182,5 +1182,7 @@ window.PDFS = {
  "nahla/math/6-8-g3": "pdf/nahla-math-6-8-g3.pdf",
  "nahla/math/6-8-g3-key": "pdf/nahla-math-6-8-g3-key.pdf",
  "nahla/math/6-9-g3": "pdf/nahla-math-6-9-g3.pdf",
- "nahla/math/6-9-g3-key": "pdf/nahla-math-6-9-g3-key.pdf"
+ "nahla/math/6-9-g3-key": "pdf/nahla-math-6-9-g3-key.pdf",
+ "atiya/ar/4-1-g2": "pdf/atiya-ar-4-1-g2.pdf",
+ "atiya/ar/4-1-g2-key": "pdf/atiya-ar-4-1-g2-key.pdf"
 };
