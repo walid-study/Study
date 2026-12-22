@@ -787,13 +787,13 @@ window.PLAN = {
               "id": "1-1",
               "name": "الموارد الطبيعية",
               "ready": true,
-              "groups": 2
+              "groups": 3
             },
             {
               "id": "1-2",
               "name": "الأنشطة الاقتصادية في دولة قطر",
               "ready": true,
-              "groups": 4
+              "groups": 5
             }
           ]
         },
@@ -811,7 +811,7 @@ window.PLAN = {
               "id": "2-2",
               "name": "الشيخ خليفة بن حمد آل ثاني",
               "ready": true,
-              "groups": 1
+              "groups": 2
             }
           ]
         }
