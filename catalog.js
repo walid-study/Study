@@ -709,7 +709,7 @@ window.PLAN = {
               "id": "1-2",
               "name": "اهتمام الإسلام بالعلم (سورة العلق، تفسير)",
               "ready": true,
-              "groups": 1
+              "groups": 2
             }
           ]
         },
@@ -721,7 +721,7 @@ window.PLAN = {
               "id": "2-1",
               "name": "أهمية سلامة الصدر (شرح وحفظ)",
               "ready": true,
-              "groups": 2
+              "groups": 3
             }
           ]
         },
@@ -745,7 +745,7 @@ window.PLAN = {
               "id": "4-1",
               "name": "أحكام الصلاة: شروطها وأركانها",
               "ready": true,
-              "groups": 2
+              "groups": 3
             }
           ]
         },
@@ -769,7 +769,7 @@ window.PLAN = {
               "id": "6-1",
               "name": "أدب الاستئذان",
               "ready": true,
-              "groups": 1
+              "groups": 2
             }
           ]
         }
