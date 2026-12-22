@@ -1052,5 +1052,7 @@ window.PDFS = {
  "nahla/isl/4-1-g2": "pdf/nahla-isl-4-1-g2.pdf",
  "nahla/isl/4-1-g2-key": "pdf/nahla-isl-4-1-g2-key.pdf",
  "nahla/ar/2-1-g2": "pdf/nahla-ar-2-1-g2.pdf",
- "nahla/ar/2-1-g2-key": "pdf/nahla-ar-2-1-g2-key.pdf"
+ "nahla/ar/2-1-g2-key": "pdf/nahla-ar-2-1-g2-key.pdf",
+ "faisal/math/5-2-g2": "pdf/math-5-2-g2.pdf",
+ "faisal/math/5-2-g2-key": "pdf/math-5-2-g2-key.pdf"
 };
