@@ -420,7 +420,7 @@ window.PLAN = {
               "id": "1-1",
               "name": "لا يعلم الغيب إلا الله (سورة الملك 12-18، تفسير)",
               "ready": true,
-              "groups": 2
+              "groups": 3
             }
           ]
         },
@@ -456,7 +456,7 @@ window.PLAN = {
               "id": "4-1",
               "name": "سجود السهو",
               "ready": true,
-              "groups": 2
+              "groups": 3
             }
           ]
         },
@@ -468,7 +468,7 @@ window.PLAN = {
               "id": "5-1",
               "name": "يوم أحد 3هـ",
               "ready": true,
-              "groups": 2
+              "groups": 3
             }
           ]
         },
