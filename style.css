@@ -1,6 +1,6 @@
 :root{color-scheme:light dark;
---bg:light-dark(#fffaf4,#1a0f07);--card:light-dark(#ffffff,#26160c);--ink:light-dark(#2e1a0e,#f8ece2);--mute:light-dark(#7c6150,#c9ad98);
---red:#c4601a;--red2:light-dark(#a8500f,#ffa463);--plasma:#f2c230;--plasmaBg:light-dark(#fff4d1,#3a2e0c);--line:light-dark(#f3e2d4,#43291a);
+--bg:light-dark(#f6fcfb,#08181a);--card:light-dark(#ffffff,#0f2326);--ink:light-dark(#10282b,#e6f5f4);--mute:light-dark(#4f6f72,#9fc6c8);
+--red:#0e7c86;--red2:light-dark(#0a6670,#4fd1d9);--plasma:#f2c230;--plasmaBg:light-dark(#fff4d1,#3a2e0c);--line:light-dark(#d5ebea,#1f4246);
 --ok:light-dark(#18794e,#4cc38a);--okBg:light-dark(#e6f6ee,#10301f);--bad:light-dark(#b3122e,#ff6b81);--badBg:light-dark(#fde8ec,#3a1018);--half:light-dark(#9a6700,#f2c230);--halfBg:light-dark(#fff4d1,#3a2e0c)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
