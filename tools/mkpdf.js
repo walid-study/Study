@@ -5,7 +5,8 @@ const { chromium } = require("/opt/node-tools/node_modules/playwright");
 const root = path.join(__dirname, ".."), out = path.join(root, "pdf"); fs.mkdirSync(out, { recursive: true });
 const sandbox = { window: {} }; vm.createContext(sandbox); vm.runInContext(fs.readFileSync(path.join(root, "catalog.js"), "utf8"), sandbox);
 const W = sandbox.window, sid = process.argv[2] || "sci", kid = process.argv[3] || "faisal", P = kid === "faisal" ? sid : `${kid}-${sid}`, plan = W.PLAN[kid][sid], EN = plan.lang === "en";
-const lessons = plan.units.flatMap(u => u.lessons.filter(l => l.ready).map(l => ({ unit: u, ...l })));
+const ONLY = process.env.ONLY ? new Set(process.env.ONLY.split(",")) : null; // ONLY="8-1,8-2": يعيد بناء ملفات هذه الدروس فقط (نسخ الطباعة + ملخص الدرس) ويحافظ على باقي الروابط
+const lessons = plan.units.flatMap(u => u.lessons.filter(l => l.ready && (!ONLY || ONLY.has(l.id))).map(l => ({ unit: u, ...l })));
 const AR = EN ? ["A", "B", "C", "D", "E", "F", "G", "H"] : ["أ", "ب", "ج", "د", "هـ", "و", "ز", "ح"];
 const css = `@page{size:A4;margin:14mm 12mm}body{font-family:Tajawal,"Noto Naskh Arabic","Noto Sans Arabic",sans-serif;direction:${EN ? "ltr" : "rtl"};font-size:13.5pt;line-height:1.7;color:#111}
 h1{font-size:17pt;margin:0}h2{font-size:13pt;margin:2px 0 8px;color:#333;font-weight:600}.hd{border-bottom:2px solid #333;padding-bottom:6px;margin-bottom:10px}
@@ -66,16 +67,16 @@ const page = (L, g, key) => EN
     await p.evaluate(fixDom); await p.pdf({ ...opt, path: path.join(out, `${P}-${l.id}.pdf`) }); keys[`${kid}/${sid}/${l.id}`] = `pdf/${P}-${l.id}.pdf`;
   }
   await p.evaluate(h => location.hash = h, `#${sid}-sum`); await p.waitForTimeout(800);
-  for (const u of plan.units) {
+  for (const u of ONLY ? [] : plan.units) {
     if (!u.lessons.some(l => l.ready)) continue;
     await p.evaluate(id => document.querySelector(`[data-l="u${id}"]`).click(), u.id); await p.waitForTimeout(900);
     await p.evaluate(fixDom); await p.pdf({ ...opt, path: path.join(out, `${P}-u${u.id}.pdf`) }); keys[`${kid}/${sid}/u${u.id}`] = `pdf/${P}-u${u.id}.pdf`;
   }
-  await p.evaluate(() => document.querySelector('[data-l="exam"]').click()); await p.waitForTimeout(1200);
-  await p.evaluate(fixDom); await p.pdf({ ...opt, path: path.join(out, `${P}-exam.pdf`) }); keys[`${kid}/${sid}/exam`] = `pdf/${P}-exam.pdf`;
+  if (!ONLY) { await p.evaluate(() => document.querySelector('[data-l="exam"]').click()); await p.waitForTimeout(1200);
+  await p.evaluate(fixDom); await p.pdf({ ...opt, path: path.join(out, `${P}-exam.pdf`) }); keys[`${kid}/${sid}/exam`] = `pdf/${P}-exam.pdf`; }
   await b.close();
   const sb2 = { window: {} }; vm.createContext(sb2); try { vm.runInContext(fs.readFileSync(path.join(root, "pdfs.js"), "utf8"), sb2) } catch (e) {}
-  const all = Object.assign({}, sb2.window.PDFS || {}); Object.keys(all).forEach(k => { if (k.startsWith(`${kid}/${sid}/`)) delete all[k] }); Object.assign(all, keys);
+  const all = Object.assign({}, sb2.window.PDFS || {}); if (!ONLY) Object.keys(all).forEach(k => { if (k.startsWith(`${kid}/${sid}/`)) delete all[k] }); Object.assign(all, keys);
   fs.writeFileSync(path.join(root, "pdfs.js"), "// يُولَّد تلقائياً بواسطة tools/mkpdf.js\nwindow.PDFS = " + JSON.stringify(all, null, 1) + ";\n");
   console.log(Object.keys(keys).length, "ملفات");
 })();

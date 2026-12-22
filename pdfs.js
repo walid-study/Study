@@ -958,5 +958,7 @@ window.PDFS = {
  "atiya/ar/u4": "pdf/atiya-ar-u4.pdf",
  "atiya/ar/u5": "pdf/atiya-ar-u5.pdf",
  "atiya/ar/u6": "pdf/atiya-ar-u6.pdf",
- "atiya/ar/exam": "pdf/atiya-ar-exam.pdf"
+ "atiya/ar/exam": "pdf/atiya-ar-exam.pdf",
+ "faisal/sci/6-7-g3": "pdf/sci-6-7-g3.pdf",
+ "faisal/sci/6-7-g3-key": "pdf/sci-6-7-g3-key.pdf"
 };
