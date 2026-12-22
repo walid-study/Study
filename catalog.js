@@ -613,7 +613,7 @@ window.PLAN = {
               "id": "2-2",
               "name": "الكلمة والجملة (النحو): الصفة",
               "ready": true,
-              "groups": 1
+              "groups": 2
             }
           ]
         },
@@ -625,7 +625,7 @@ window.PLAN = {
               "id": "3-1",
               "name": "القراءة: «النخيل»",
               "ready": true,
-              "groups": 1
+              "groups": 2
             },
             {
               "id": "3-2",
