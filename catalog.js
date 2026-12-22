@@ -841,7 +841,7 @@ window.PLAN = {
           { id: "6e", name: "Story: The Time Capsule", ready: true, groups: 1 },
           { id: "6f", name: "Phonics: or and o sounds", ready: true, groups: 1 } ] },
         { id: "7", name: "Module 7: Make a difference", lessons: [
-          { id: "7a", name: "Whose is it? Possessives and object pronouns", ready: true, groups: 3 },
+          { id: "7a", name: "Whose is it? Possessives and object pronouns", ready: true, groups: 4 },
           { id: "7b", name: "Our world: protect the oceans", ready: true, groups: 2 },
           { id: "7c", name: "Let's talk: Is there anything...?", ready: true, groups: 1 },
           { id: "7d", name: "Project: how to make a bookmark", ready: true, groups: 1 },
