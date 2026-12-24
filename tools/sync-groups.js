@@ -12,7 +12,7 @@ let kid = "", sub = "", changed = 0, lastId = "";
 const out = lines.map(l => {
   let m;
   if ((m = l.match(/^  (faisal|nahla|atiya): \{/))) kid = m[1];
-  else if ((m = l.match(/^    (sci|eng|math|soc|isl|ar|comp): \{/))) sub = m[1];
+  else if ((m = l.match(/^    (sci|eng|math|soc|isl|ar|comp|cs): \{/))) sub = m[1];
   else if (kid && sub && (m = l.match(/^\s*"id": "([^"]+)",?\s*$/))) { lastId = m[1]; return l }
   else if (kid && sub && lastId && (m = l.match(/^(\s*"groups": )(\d+)(,?)\s*$/))) {
     const n = cnt[`${kid}/${sub}/${lastId}`]; if (n && n !== +m[2]) { changed++; return `${m[1]}${n}${m[3]}` } return l;
