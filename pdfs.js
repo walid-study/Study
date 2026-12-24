@@ -1190,5 +1190,20 @@ window.PDFS = {
  "atiya/soc/1-2-g5": "pdf/atiya-soc-1-2-g5.pdf",
  "atiya/soc/1-2-g5-key": "pdf/atiya-soc-1-2-g5-key.pdf",
  "atiya/soc/2-2-g2": "pdf/atiya-soc-2-2-g2.pdf",
- "atiya/soc/2-2-g2-key": "pdf/atiya-soc-2-2-g2-key.pdf"
+ "atiya/soc/2-2-g2-key": "pdf/atiya-soc-2-2-g2-key.pdf",
+ "nahla/eng/8a-g1": "pdf/nahla-eng-8a-g1.pdf",
+ "nahla/eng/8a-g1-key": "pdf/nahla-eng-8a-g1-key.pdf",
+ "nahla/eng/8b-g1": "pdf/nahla-eng-8b-g1.pdf",
+ "nahla/eng/8b-g1-key": "pdf/nahla-eng-8b-g1-key.pdf",
+ "nahla/eng/8c-g1": "pdf/nahla-eng-8c-g1.pdf",
+ "nahla/eng/8c-g1-key": "pdf/nahla-eng-8c-g1-key.pdf",
+ "nahla/eng/8d-g1": "pdf/nahla-eng-8d-g1.pdf",
+ "nahla/eng/8d-g1-key": "pdf/nahla-eng-8d-g1-key.pdf",
+ "nahla/eng/8e-g1": "pdf/nahla-eng-8e-g1.pdf",
+ "nahla/eng/8e-g1-key": "pdf/nahla-eng-8e-g1-key.pdf",
+ "nahla/eng/8a": "pdf/nahla-eng-8a.pdf",
+ "nahla/eng/8b": "pdf/nahla-eng-8b.pdf",
+ "nahla/eng/8c": "pdf/nahla-eng-8c.pdf",
+ "nahla/eng/8d": "pdf/nahla-eng-8d.pdf",
+ "nahla/eng/8e": "pdf/nahla-eng-8e.pdf"
 };

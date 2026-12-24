@@ -526,7 +526,7 @@ window.PLAN = {
     },
     eng: {
       lang: "en",
-      exam: "نطاق اختبار منتصف الفصل الدراسي الثاني (مؤقت: حسب مواصفات العام الماضي، ويُحدَّث عند صدور مواصفات هذا العام): Module 6 و Module 7. الاستماع والمحادثة الشفهية والدروس الإثرائية خارج المنصة.",
+      exam: "نطاق اختبار منتصف الفصل الدراسي الثاني (حسب الخطة الفصلية الجديدة 2026-27، ومؤقت حتى صدور المواصفات الجديدة؛ أُضيف Module 8 بطلب وليد، وأسئلة المراجعة المعتادة بعد المنتصف قُدّمت قبله): Module 6 و Module 7 و Module 8. الاستماع والمحادثة الشفهية والدروس الإثرائية خارج المنصة.",
       units: [
         { id: "6", name: "Module 6: What's it like?", lessons: [
           { id: "6a", name: "Free-time activities and Top Stars", ready: true, groups: 3 },
@@ -539,6 +539,12 @@ window.PLAN = {
           { id: "7b", name: "Our world: exploring London", ready: true, groups: 2 },
           { id: "7c", name: "Let's talk: jobs and creative people", ready: true, groups: 2 },
           { id: "7d", name: "Project: writing a film review", ready: true, groups: 1 } ] },
+        { id: "8", name: "Module 8: Go green!", lessons: [
+          { id: "8a", name: "Song and Top Stars: will, may and might", ready: true, groups: 1 },
+          { id: "8b", name: "Our world: pollution and if type 1", ready: true, groups: 1 },
+          { id: "8c", name: "Let's talk: facts about water", ready: true, groups: 1 },
+          { id: "8d", name: "Project: a leaflet about World Environment Day", ready: true, groups: 1 },
+          { id: "8e", name: "Reading Time: Use it again! (upcycling)", ready: true, groups: 1 } ] },
         { id: "x", name: "تدريب للاختبار (قراءة خارجية وأسئلة عامة)", pill: "ملخص تدريب الاختبار", lessons: [
           { id: "ex", name: "Unseen reading and general questions", ready: true, groups: 1 } ] }
       ]
@@ -2040,6 +2046,8 @@ window.REFS = {
       { name: "كتاب الطالب: Module 6 و Module 7", desc: "الصفحات 67 إلى 90. نسخة مصغّرة من الكتاب", path: "refs/eng-nahla/sb-m6-m7.pdf" },
       { name: "كتاب الأنشطة (Workbook): Module 6 و Module 7", desc: "نسخة مصغّرة", path: "refs/eng-nahla/wb-m6-m7.pdf" },
       { name: "مرجع القواعد (Grammar Reference)", desc: "نسخة مصغّرة", path: "refs/eng-nahla/grammar-ref.pdf" },
+      { name: "ملخص واختبار Module 8 (أحمد رجب)", desc: "مفردات وقواعد واختبار 50 درجة", path: "refs/eng-nahla/1073-m8-summary-test.pdf" },
+      { name: "أوراق علاجية وإثرائية Module 8", desc: "", path: "refs/eng-nahla/5035-m8-1.pdf" },
       { name: "حل كتاب الأنشطة (1)", desc: "ناقص: الصفحات 59 إلى 73 فقط", path: "refs/eng-nahla/1936-1.pdf" },
       { name: "حل كتاب الأنشطة (2)", desc: "", path: "refs/eng-nahla/1936-2.pdf" },
       { name: "حل كتاب الأنشطة (3)", desc: "", path: "refs/eng-nahla/1936-3.pdf" },
