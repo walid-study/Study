@@ -552,8 +552,8 @@ window.PLAN = {
           { id: "7c", name: "Let's talk: jobs and creative people", ready: true, groups: 2 },
           { id: "7d", name: "Project: writing a film review", ready: true, groups: 1 } ] },
         { id: "8", name: "Module 8: Go green!", lessons: [
-          { id: "8a", name: "Song and Top Stars: will, may and might", ready: true, groups: 1 },
-          { id: "8b", name: "Our world: pollution and if type 1", ready: true, groups: 1 },
+          { id: "8a", name: "Song and Top Stars: will, may and might", ready: true, groups: 3 },
+          { id: "8b", name: "Our world: pollution and if type 1", ready: true, groups: 2 },
           { id: "8c", name: "Let's talk: facts about water", ready: true, groups: 1 },
           { id: "8d", name: "Project: a leaflet about World Environment Day", ready: true, groups: 1 },
           { id: "8e", name: "Reading Time: Use it again! (upcycling)", ready: true, groups: 1 } ] },
