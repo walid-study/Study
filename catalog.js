@@ -571,7 +571,7 @@ window.PLAN = {
           { id: "5-8", name: "فهم المتغيرات التابعة والمستقلة", ready: true, groups: 3 }, { id: "5-9", name: "استعمال الأنماط لكتابة وحل المعادلات", ready: true, groups: 3 }, ] },
         { id: "6", name: "الوحدة 6: فهم واستعمال النسبة والمعدل", lessons: [
           { id: "6-1", name: "فهم النسب", ready: true, groups: 3 }, { id: "6-2", name: "تكوين نسب متكافئة", ready: true, groups: 4 }, { id: "6-3", name: "مقارنة النسب", ready: true, groups: 2 },
-          { id: "6-4", name: "تمثيل النسب بيانياً", ready: true, groups: 2 }, { id: "6-5", name: "فهم المعدلات ومعدلات الوحدة", ready: true, groups: 3 }, { id: "6-6", name: "مقارنة معدلات الوحدة", ready: true, groups: 2 },
+          { id: "6-4", name: "تمثيل النسب بيانياً", ready: true, groups: 2 }, { id: "6-5", name: "فهم المعدلات ومعدلات الوحدة", ready: true, groups: 4 }, { id: "6-6", name: "مقارنة معدلات الوحدة", ready: true, groups: 2 },
  { id: "6-8", name: "التبرير المنطقي للنسب: تحويل الوحدات الإنجليزية", ready: true, groups: 3 }, { id: "6-9", name: "التبرير المنطقي للنسب: تحويل الوحدات المترية", ready: true, groups: 3 }, ] }
       ]
     },
