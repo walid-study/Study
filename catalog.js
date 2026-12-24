@@ -811,7 +811,7 @@ window.PLAN = {
     },
     eng: {
       lang: "en",
-      exam: "نطاق اختبار منتصف الفصل الدراسي الثاني (حسب مواصفات العام الماضي مرجعاً مؤقتاً؛ الخطة الجديدة 2026-2027 تُدرّس Module 8 قبل المنتصف لكن لم يصدر ما يؤكد دخوله في الاختبار، وتُراجَع عند صدور المواصفات): Module 6 و Module 7. الاستماع والمحادثة الشفهية والدروس الإثرائية خارج المنصة.",
+      exam: "نطاق اختبار منتصف الفصل الدراسي الثاني حسب الخطة الفصلية الجديدة 2026-2027: Module 6 و Module 7 و Module 8 (In the future). مواصفات الاختبار الجديدة لم تصدر بعد (القديمة كانت Module 6 و 7 فقط)، فتُراجَع عند صدورها. أسئلة Module 8 من الكتاب ومفتاح الكتاب، ثم أوراق نهاية الفصل لعدم وجود أوراق منتصف لها. الاستماع والمحادثة الشفهية والدروس الإثرائية (CLIL 4) خارج المنصة.",
       units: [
         { id: "6", name: "Module 6: Places", lessons: [
           { id: "6a", name: "Places and was / were", ready: true, groups: 5 },
@@ -826,6 +826,13 @@ window.PLAN = {
           { id: "7c", name: "Let's talk: Is there anything...?", ready: true, groups: 2 },
           { id: "7d", name: "Project: how to make a bookmark", ready: true, groups: 1 },
           { id: "7e", name: "Phonics: air sounds and -ed endings", ready: true, groups: 1 } ] },
+        { id: "8", name: "Module 8: In the future", lessons: [
+          { id: "8a", name: "Song: jobs and going to", ready: true, groups: 2 },
+          { id: "8b", name: "Top Stars: at the wildlife park", ready: true, groups: 2 },
+          { id: "8c", name: "Our World and Let's Talk: holiday plans", ready: true, groups: 2 },
+          { id: "8d", name: "Project: Afaf's diary", ready: true, groups: 1 },
+          { id: "8e", name: "Story: A False Alarm", ready: true, groups: 1 },
+          { id: "8f", name: "Phonics: the endings of past verbs (-ed)", ready: true, groups: 1 } ] },
         { id: "x", name: "تدريب للاختبار (قراءة خارجية وأسئلة عامة)", pill: "ملخص تدريب الاختبار", lessons: [
           { id: "ex", name: "Unseen reading and general questions", ready: true, groups: 1 } ] }
       ]
