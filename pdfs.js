@@ -1286,5 +1286,17 @@ window.PDFS = {
  "atiya/eng/8c": "pdf/atiya-eng-8c.pdf",
  "atiya/eng/8d": "pdf/atiya-eng-8d.pdf",
  "atiya/eng/8e": "pdf/atiya-eng-8e.pdf",
- "atiya/eng/8f": "pdf/atiya-eng-8f.pdf"
+ "atiya/eng/8f": "pdf/atiya-eng-8f.pdf",
+ "atiya/cs/2-1-g1": "pdf/atiya-cs-2-1-g1.pdf",
+ "atiya/cs/2-1-g1-key": "pdf/atiya-cs-2-1-g1-key.pdf",
+ "atiya/cs/2-2-g1": "pdf/atiya-cs-2-2-g1.pdf",
+ "atiya/cs/2-2-g1-key": "pdf/atiya-cs-2-2-g1-key.pdf",
+ "atiya/cs/3-1-g1": "pdf/atiya-cs-3-1-g1.pdf",
+ "atiya/cs/3-1-g1-key": "pdf/atiya-cs-3-1-g1-key.pdf",
+ "atiya/cs/3-2-g1": "pdf/atiya-cs-3-2-g1.pdf",
+ "atiya/cs/3-2-g1-key": "pdf/atiya-cs-3-2-g1-key.pdf",
+ "atiya/cs/2-1": "pdf/atiya-cs-2-1.pdf",
+ "atiya/cs/2-2": "pdf/atiya-cs-2-2.pdf",
+ "atiya/cs/3-1": "pdf/atiya-cs-3-1.pdf",
+ "atiya/cs/3-2": "pdf/atiya-cs-3-2.pdf"
 };
