@@ -1302,5 +1302,9 @@ window.PDFS = {
  "atiya/cs/1-5-g3": "pdf/atiya-cs-1-5-g3.pdf",
  "atiya/cs/1-5-g3-key": "pdf/atiya-cs-1-5-g3-key.pdf",
  "atiya/cs/2-3-g2": "pdf/atiya-cs-2-3-g2.pdf",
- "atiya/cs/2-3-g2-key": "pdf/atiya-cs-2-3-g2-key.pdf"
+ "atiya/cs/2-3-g2-key": "pdf/atiya-cs-2-3-g2-key.pdf",
+ "nahla/math/6-2-g4": "pdf/nahla-math-6-2-g4.pdf",
+ "nahla/math/6-2-g4-key": "pdf/nahla-math-6-2-g4-key.pdf",
+ "nahla/cs/2-1-g2": "pdf/nahla-cs-2-1-g2.pdf",
+ "nahla/cs/2-1-g2-key": "pdf/nahla-cs-2-1-g2-key.pdf"
 };

@@ -570,7 +570,7 @@ window.PLAN = {
           { id: "5-4", name: "كتابة وحل معادلات الضرب والقسمة", ready: true, groups: 4 }, { id: "5-6", name: "فهم وكتابة المتباينات", ready: true, groups: 4 }, { id: "5-7", name: "حل المتباينات", ready: true, groups: 3 },
           { id: "5-8", name: "فهم المتغيرات التابعة والمستقلة", ready: true, groups: 3 }, { id: "5-9", name: "استعمال الأنماط لكتابة وحل المعادلات", ready: true, groups: 3 }, ] },
         { id: "6", name: "الوحدة 6: فهم واستعمال النسبة والمعدل", lessons: [
-          { id: "6-1", name: "فهم النسب", ready: true, groups: 3 }, { id: "6-2", name: "تكوين نسب متكافئة", ready: true, groups: 3 }, { id: "6-3", name: "مقارنة النسب", ready: true, groups: 2 },
+          { id: "6-1", name: "فهم النسب", ready: true, groups: 3 }, { id: "6-2", name: "تكوين نسب متكافئة", ready: true, groups: 4 }, { id: "6-3", name: "مقارنة النسب", ready: true, groups: 2 },
           { id: "6-4", name: "تمثيل النسب بيانياً", ready: true, groups: 2 }, { id: "6-5", name: "فهم المعدلات ومعدلات الوحدة", ready: true, groups: 3 }, { id: "6-6", name: "مقارنة معدلات الوحدة", ready: true, groups: 2 },
  { id: "6-8", name: "التبرير المنطقي للنسب: تحويل الوحدات الإنجليزية", ready: true, groups: 3 }, { id: "6-9", name: "التبرير المنطقي للنسب: تحويل الوحدات المترية", ready: true, groups: 3 }, ] }
       ]
@@ -582,7 +582,7 @@ window.PLAN = {
         { id: "1", name: "الوحدة 1: مشاركة أفكاري", lessons: [
           { id: "1-1", name: "أساسيات الويب", ready: true, groups: 2 }, { id: "1-2", name: "إنشاء موقعك الإلكتروني (النظري)", ready: true, groups: 2 }, { id: "1-3", name: "تطوير موقعك الإلكتروني", ready: true, groups: 1 }, { id: "1-4", name: "وسائل التواصل الاجتماعي", ready: true, groups: 1 } ] },
         { id: "2", name: "الوحدة 2: النمذجة بالروبوت", lessons: [
-          { id: "2-1", name: "إنترنت الأشياء IoT", ready: true, groups: 1 }, { id: "2-2", name: "الروبوت والسلامة المرورية", ready: true, groups: 1 } ] }
+          { id: "2-1", name: "إنترنت الأشياء IoT", ready: true, groups: 2 }, { id: "2-2", name: "الروبوت والسلامة المرورية", ready: true, groups: 1 } ] }
       ]
     }
   },
