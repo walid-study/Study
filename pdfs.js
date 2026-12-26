@@ -1338,5 +1338,11 @@ window.PDFS = {
  "faisal/eng/ex-g8": "pdf/eng-ex-g8.pdf",
  "faisal/eng/ex-g8-key": "pdf/eng-ex-g8-key.pdf",
  "atiya/sci/4-1-g4": "pdf/atiya-sci-4-1-g4.pdf",
- "atiya/sci/4-1-g4-key": "pdf/atiya-sci-4-1-g4-key.pdf"
+ "atiya/sci/4-1-g4-key": "pdf/atiya-sci-4-1-g4-key.pdf",
+ "faisal/math/4-1-g4": "pdf/math-4-1-g4.pdf",
+ "faisal/math/4-1-g4-key": "pdf/math-4-1-g4-key.pdf",
+ "faisal/math/4-4-g3": "pdf/math-4-4-g3.pdf",
+ "faisal/math/4-4-g3-key": "pdf/math-4-4-g3-key.pdf",
+ "faisal/math/5-1-g2": "pdf/math-5-1-g2.pdf",
+ "faisal/math/5-1-g2-key": "pdf/math-5-1-g2-key.pdf"
 };
