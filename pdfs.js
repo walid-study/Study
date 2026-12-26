@@ -1336,5 +1336,7 @@ window.PDFS = {
  "faisal/eng/ex-g7": "pdf/eng-ex-g7.pdf",
  "faisal/eng/ex-g7-key": "pdf/eng-ex-g7-key.pdf",
  "faisal/eng/ex-g8": "pdf/eng-ex-g8.pdf",
- "faisal/eng/ex-g8-key": "pdf/eng-ex-g8-key.pdf"
+ "faisal/eng/ex-g8-key": "pdf/eng-ex-g8-key.pdf",
+ "atiya/sci/4-1-g4": "pdf/atiya-sci-4-1-g4.pdf",
+ "atiya/sci/4-1-g4-key": "pdf/atiya-sci-4-1-g4-key.pdf"
 };
