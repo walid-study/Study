@@ -103,7 +103,7 @@ window.PLAN = {
               "id": "5-1",
               "name": "القراءة: «السياحة في بلادي»",
               "ready": true,
-              "groups": 1
+              "groups": 2
             },
             {
               "id": "5-2",
