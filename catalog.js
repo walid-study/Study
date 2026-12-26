@@ -533,7 +533,7 @@ window.PLAN = {
           { id: "5-1", name: "ما أجزاء الزهرة؟", ready: true, groups: 2 }, { id: "5-2", name: "ما المراحل المختلفة في دورة حياة النباتات الزهرية؟", ready: true, groups: 2 }, { id: "5-3", name: "كيف تساعد الرياح أو الحيوانات على التلقيح؟", ready: true, groups: 2 },
           { id: "5-4", name: "ما المدى الذي تصل إليه البذور بواسطة طرق الانتشار المختلفة؟", ready: true, groups: 2 }, { id: "5-5", name: "كيف يساعد تركيب البذور على انتشارها؟", ready: true, groups: 2 } ] },
         { id: "6", name: "الوحدة 6: النظام الشمسي", lessons: [
-          { id: "6-1", name: "ما النظام الشمسي؟", ready: true, groups: 2 } ] }
+          { id: "6-1", name: "ما النظام الشمسي؟", ready: true, groups: 3 } ] }
       ]
     },
     eng: {
@@ -558,7 +558,7 @@ window.PLAN = {
           { id: "8d", name: "Project: a leaflet about World Environment Day", ready: true, groups: 1 },
           { id: "8e", name: "Reading Time: Use it again! (upcycling)", ready: true, groups: 1 } ] },
         { id: "x", name: "تدريب للاختبار (قراءة خارجية وأسئلة عامة)", pill: "ملخص تدريب الاختبار", lessons: [
-          { id: "ex", name: "Unseen reading and general questions", ready: true, groups: 1 } ] }
+          { id: "ex", name: "Unseen reading and general questions", ready: true, groups: 2 } ] }
       ]
     },
     math: {

@@ -1308,5 +1308,9 @@ window.PDFS = {
  "nahla/cs/2-1-g2": "pdf/nahla-cs-2-1-g2.pdf",
  "nahla/cs/2-1-g2-key": "pdf/nahla-cs-2-1-g2-key.pdf",
  "nahla/math/6-5-g4": "pdf/nahla-math-6-5-g4.pdf",
- "nahla/math/6-5-g4-key": "pdf/nahla-math-6-5-g4-key.pdf"
+ "nahla/math/6-5-g4-key": "pdf/nahla-math-6-5-g4-key.pdf",
+ "nahla/sci/6-1-g3": "pdf/nahla-sci-6-1-g3.pdf",
+ "nahla/sci/6-1-g3-key": "pdf/nahla-sci-6-1-g3-key.pdf",
+ "nahla/eng/ex-g2": "pdf/nahla-eng-ex-g2.pdf",
+ "nahla/eng/ex-g2-key": "pdf/nahla-eng-ex-g2-key.pdf"
 };
