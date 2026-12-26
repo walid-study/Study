@@ -288,11 +288,11 @@ window.PLAN = {
         { id: "6", name: "Module 6: Making a difference", lessons: [
           { id: "6a", name: "Pay it Forward", ready: true, groups: 6 },
           { id: "6b", name: "Helping people in need", ready: true, groups: 5 },
-          { id: "6c", name: "SeaHelp", ready: true, groups: 4 },
+          { id: "6c", name: "SeaHelp", ready: true, groups: 5 },
           { id: "6d", name: "Food and recipes", ready: true, groups: 2 },
           { id: "6e", name: "Helping out and events", ready: true, groups: 3 } ] },
         { id: "x", name: "تدريب للاختبار (قراءة خارجية وأسئلة عامة)", pill: "ملخص تدريب الاختبار", lessons: [
-          { id: "ex", name: "Unseen reading and general questions", ready: true, groups: 1 } ] }
+          { id: "ex", name: "Unseen reading and general questions", ready: true, groups: 3 } ] }
       ]
     },
     math: {
