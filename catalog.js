@@ -384,7 +384,7 @@ window.PLAN = {
               "id": "4-1",
               "name": "القراءة: «دار الوثائق القطرية»",
               "ready": true,
-              "groups": 1
+              "groups": 2
             }
           ]
         }
