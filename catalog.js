@@ -617,7 +617,7 @@ window.PLAN = {
               "id": "2-1",
               "name": "القراءة: قصيدة «أشواق إلى الكعبة»",
               "ready": true,
-              "groups": 2
+              "groups": 3
             },
             {
               "id": "2-2",
@@ -635,7 +635,7 @@ window.PLAN = {
               "id": "3-1",
               "name": "القراءة: «النخيل»",
               "ready": true,
-              "groups": 3
+              "groups": 4
             },
             {
               "id": "3-2",
