@@ -1326,5 +1326,15 @@ window.PDFS = {
  "faisal/eng/ex-g2": "pdf/eng-ex-g2.pdf",
  "faisal/eng/ex-g2-key": "pdf/eng-ex-g2-key.pdf",
  "faisal/eng/ex-g3": "pdf/eng-ex-g3.pdf",
- "faisal/eng/ex-g3-key": "pdf/eng-ex-g3-key.pdf"
+ "faisal/eng/ex-g3-key": "pdf/eng-ex-g3-key.pdf",
+ "faisal/eng/ex-g4": "pdf/eng-ex-g4.pdf",
+ "faisal/eng/ex-g4-key": "pdf/eng-ex-g4-key.pdf",
+ "faisal/eng/ex-g5": "pdf/eng-ex-g5.pdf",
+ "faisal/eng/ex-g5-key": "pdf/eng-ex-g5-key.pdf",
+ "faisal/eng/ex-g6": "pdf/eng-ex-g6.pdf",
+ "faisal/eng/ex-g6-key": "pdf/eng-ex-g6-key.pdf",
+ "faisal/eng/ex-g7": "pdf/eng-ex-g7.pdf",
+ "faisal/eng/ex-g7-key": "pdf/eng-ex-g7-key.pdf",
+ "faisal/eng/ex-g8": "pdf/eng-ex-g8.pdf",
+ "faisal/eng/ex-g8-key": "pdf/eng-ex-g8-key.pdf"
 };

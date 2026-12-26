@@ -292,7 +292,7 @@ window.PLAN = {
           { id: "6d", name: "Food and recipes", ready: true, groups: 2 },
           { id: "6e", name: "Helping out and events", ready: true, groups: 3 } ] },
         { id: "x", name: "تدريب للاختبار (قراءة خارجية وأسئلة عامة)", pill: "ملخص تدريب الاختبار", lessons: [
-          { id: "ex", name: "Unseen reading and general questions", ready: true, groups: 3 } ] }
+          { id: "ex", name: "Unseen reading and general questions", ready: true, groups: 8 } ] }
       ]
     },
     math: {
