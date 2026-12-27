@@ -285,7 +285,7 @@ window.PLAN = {
           { id: "7c", name: "Minimalism", ready: true, groups: 4 },
           { id: "7d", name: "Handmade objects and shopping", ready: true, groups: 3 } ] },
         { id: "x", name: "تدريب للاختبار (قراءة خارجية وأسئلة عامة)", pill: "ملخص تدريب الاختبار", lessons: [
-          { id: "ex", name: "Unseen reading and general questions", ready: true, groups: 8 } ] }
+          { id: "ex", name: "Unseen reading and general questions", ready: true, groups: 9 } ] }
       ]
     },
     math: {

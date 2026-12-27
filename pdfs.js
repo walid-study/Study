@@ -1452,5 +1452,7 @@ window.PDFS = {
  "faisal/eng/7c-g4": "pdf/eng-7c-g4.pdf",
  "faisal/eng/7c-g4-key": "pdf/eng-7c-g4-key.pdf",
  "faisal/eng/7d-g3": "pdf/eng-7d-g3.pdf",
- "faisal/eng/7d-g3-key": "pdf/eng-7d-g3-key.pdf"
+ "faisal/eng/7d-g3-key": "pdf/eng-7d-g3-key.pdf",
+ "faisal/eng/ex-g9": "pdf/eng-ex-g9.pdf",
+ "faisal/eng/ex-g9-key": "pdf/eng-ex-g9-key.pdf"
 };
