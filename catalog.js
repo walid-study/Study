@@ -280,10 +280,10 @@ window.PLAN = {
           { id: "6d", name: "Food and recipes", ready: true, groups: 2 },
           { id: "6e", name: "Helping out and events", ready: true, groups: 3 } ] },
         { id: "7", name: "Module 7: A material world", lessons: [
-          { id: "7a", name: "Fashion and designs", ready: true, groups: 2 },
-          { id: "7b", name: "Money", ready: true, groups: 3 },
-          { id: "7c", name: "Minimalism", ready: true, groups: 2 },
-          { id: "7d", name: "Handmade objects and shopping", ready: true, groups: 2 } ] },
+          { id: "7a", name: "Fashion and designs", ready: true, groups: 4 },
+          { id: "7b", name: "Money", ready: true, groups: 8 },
+          { id: "7c", name: "Minimalism", ready: true, groups: 4 },
+          { id: "7d", name: "Handmade objects and shopping", ready: true, groups: 3 } ] },
         { id: "x", name: "تدريب للاختبار (قراءة خارجية وأسئلة عامة)", pill: "ملخص تدريب الاختبار", lessons: [
           { id: "ex", name: "Unseen reading and general questions", ready: true, groups: 8 } ] }
       ]
